@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+models/
+photo_ai_colab.zip
+photo_ai_model.zip
+.ipynb_checkpoints/

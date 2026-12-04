@@ -1,0 +1,2246 @@
+[
+  {
+    "id": 1,
+    "slug": "paracheirodon-axelrodi",
+    "nom_scientifique": "Paracheirodon axelrodi",
+    "nom_commun": {
+      "fr": "Cardinalis",
+      "en": "Cardinal tetra"
+    },
+    "genre": "Paracheirodon",
+    "famille": "Acestrorhamphidae",
+    "classification": "Characiformes › Acestrorhamphidae",
+    "auteur": "(Schultz, 1956)",
+    "uicn": "LC",
+    "zone_geo": "Amérique du Sud",
+    "type_eau": "douce",
+    "regime": "omnivore",
+    "mode_vie": "banc",
+    "comportement": "pacifique",
+    "robustesse": "tolérant",
+    "courant": "doux",
+    "disponibilite": "très courant",
+    "taille_cm": 4.0,
+    "longevite_ans": 5,
+    "litrage_mini": 100,
+    "nb_individus_mini": 10,
+    "temperature": [
+      25,
+      29
+    ],
+    "ph": [
+      4.0,
+      6.5
+    ],
+    "gh": [
+      3.0,
+      12.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Le cardinalis a été décrit en 1956 par l'ichtyologiste américain Leonard P. Schultz dans la revue d'aquariophilie *Tropical Fish Hobbyist*, sous le nom *Cheirodon axelrodi*. George Myers et Stanley Weitzman s'apprêtaient à publier la même espèce sous le nom *Hyphessobrycon cardinalis* : la règle d'antériorité a retenu le nom de Schultz, dédié à Herbert R. Axelrod, fondateur de la revue.\n\nIl se distingue du néon bleu par sa bande rouge qui couvre toute la face ventrale, de la tête à la queue. Une révision de la classification des tétras publiée en 2024 le range désormais dans la famille des Acestrorhamphidae, séparée des Characidae.",
+        "habitat": "Il fréquente les petits cours d'eau forestiers et les bras secondaires à courant lent. Dans le bassin du rio Negro, ce sont des igapós et igarapés aux eaux noires : très acides, presque sans dureté, teintées de brun par les substances humiques des feuilles en décomposition, sous une végétation riveraine dense. Dans l'Orénoque, il vit plutôt dans les morichales, aux eaux claires sur fond de sable.\n\nLe rythme des crues structure sa vie : à la saison sèche, les poissons se regroupent en grands bancs dans les chenaux, puis se dispersent dans la forêt inondée quand les eaux montent. Des études génétiques ont montré que les populations du haut rio Negro sont des lignées anciennes et distinctes, jugées prioritaires pour la conservation.",
+        "comportement": "Paisible et grégaire, il nage en bancs serrés dans la couche d'eau moyenne et se nourrit de vers, de petits crustacés et de débris végétaux. Dans la nature, c'est presque un poisson annuel : les individus de plus d'un an y sont rares, alors qu'il vit plusieurs années en aquarium.\n\nUn groupe d'au moins 8 à 10 individus le met en confiance et révèle un comportement de banc naturel. Sa reproduction en captivité reste délicate : une grande partie des cardinalis du commerce est encore pêchée dans le moyen rio Negro, notamment dans le cadre du Projet Piaba, une pêche encadrée qui fait vivre les communautés riveraines.",
+        "repartition": "Moyen et haut rio Negro, canal de Casiquiare et haut Orénoque (Brésil, Colombie, Venezuela)"
+      },
+      "en": {
+        "presentation": "The cardinal tetra was described in 1956 by the American ichthyologist Leonard P. Schultz in the aquarium magazine *Tropical Fish Hobbyist*, as *Cheirodon axelrodi*. George Myers and Stanley Weitzman were about to publish the same species as *Hyphessobrycon cardinalis*: the rule of priority kept Schultz's name, dedicated to Herbert R. Axelrod, the magazine's founder.\n\nIt differs from the neon tetra by its red band covering the whole underside, from head to tail. A revision of tetra classification published in 2024 now places it in the family Acestrorhamphidae, separate from the Characidae.",
+        "habitat": "It frequents small forest streams and slow side channels. In the Rio Negro basin these are igapós and igarapés with black water: very acidic, almost without hardness, stained brown by humic substances from decaying leaves, under dense bank vegetation. In the Orinoco it lives rather in morichales, with clear water over sand.\n\nThe rhythm of the floods shapes its life: in the dry season the fish gather in large shoals in the channels, then disperse into the flooded forest as the water rises. Genetic studies have shown that the upper Rio Negro populations are ancient, distinct lineages, considered priorities for conservation.",
+        "comportement": "Peaceful and gregarious, it swims in tight shoals in the middle water layer and feeds on worms, small crustaceans and plant debris. In the wild it is almost an annual fish: individuals over one year old are rare, whereas it lives several years in the aquarium.\n\nA group of at least 8 to 10 gives it confidence and reveals natural shoaling behaviour. Its breeding in captivity remains tricky: many cardinals in the trade are still caught in the middle Rio Negro, notably through Project Piaba, a managed fishery that supports riverside communities.",
+        "repartition": "Middle and upper Rio Negro, Casiquiare canal and upper Orinoco (Brazil, Colombia, Venezuela)"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "paracheirodon-axelrodi-1.jpg",
+        "auteur": "Henrique Pinto",
+        "licence": "CC BY 2.0",
+        "licence_url": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Waking_up.jpg"
+      },
+      {
+        "fichier": "paracheirodon-axelrodi-2.jpg",
+        "auteur": "Artūrs Grebstelis",
+        "licence": "CC BY 2.0",
+        "licence_url": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cardinal_tetras.jpg"
+      },
+      {
+        "fichier": "paracheirodon-axelrodi-3.jpg",
+        "auteur": "CHUCAO",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cardinal_Paracheirodon_axelrodi_(3).jpg"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "tyttocharax-tambopatensis",
+    "nom_scientifique": "Tyttocharax tambopatensis",
+    "nom_commun": {
+      "fr": "Tétra colibiri bleu azul",
+      "en": "Tambopata tetra"
+    },
+    "genre": "Tyttocharax",
+    "famille": "Stevardiidae",
+    "classification": "Characiformes › Stevardiidae",
+    "auteur": "Weitzman & Ortega, 1995",
+    "uicn": "LC",
+    "zone_geo": "Amérique du Sud",
+    "type_eau": "douce",
+    "regime": "omnivore",
+    "mode_vie": "banc",
+    "comportement": "pacifique",
+    "robustesse": "tolérant",
+    "courant": "doux",
+    "disponibilite": "rare",
+    "taille_cm": 2.0,
+    "longevite_ans": 5,
+    "litrage_mini": 60,
+    "nb_individus_mini": 10,
+    "temperature": [
+      23,
+      26
+    ],
+    "ph": [
+      5.0,
+      6.0
+    ],
+    "gh": [
+      1.0,
+      5.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Décrit en 1995 par Stanley Weitzman et Hernán Ortega, ce tétra doit son nom à la rivière Tambopata, dans le sud-est du Pérou. Avec une longueur maximale d'environ 1,6 cm sans la queue, c'est l'un des plus petits characiformes connus.\n\nLe genre *Tyttocharax* appartient à la sous-famille des Xenurobryconinae ; la révision de la classification des tétras publiée en 2024 place ce groupe dans la famille des Stevardiidae, distincte des Characidae.",
+        "habitat": "Il habite de petits ruisseaux d'eau noire qui traversent les palmeraies à *Mauritia flexuosa* (aguajales) de l'Amazonie péruvienne. On le trouve surtout dans les mares et les zones calmes de cours d'eau de 2 à 4 m de large bordés de forêt-galerie, sur 20 à 60 cm de profondeur.\n\nLe courant y est faible, le fond sableux ou caillouteux, encombré de débris végétaux. Il se tient près des berges, où la végétation lui offre un abri contre les prédateurs.",
+        "comportement": "Poisson de banc, il nage près de la surface en groupes de 20 à 80 individus dans la nature. Sa très petite taille en fait un poisson à réserver à un aquarium spécifique ou partagé avec des espèces minuscules et paisibles, avec une nourriture vivante très fine.\n\nIl reste rare dans le commerce et peu documenté en aquarium ; la maintenance en groupe important, dans une eau douce et acide, reproduit au mieux ses conditions naturelles.",
+        "repartition": "Bassins des rivières Manu et Tambopata, Amazonie péruvienne (Madre de Dios)"
+      },
+      "en": {
+        "presentation": "Described in 1995 by Stanley Weitzman and Hernán Ortega, this tetra is named after the Tambopata River, in south-eastern Peru. With a maximum length of about 1.6 cm without the tail, it is one of the smallest known characiforms.\n\nThe genus *Tyttocharax* belongs to the subfamily Xenurobryconinae; the revision of tetra classification published in 2024 places this group in the family Stevardiidae, separate from the Characidae.",
+        "habitat": "It inhabits small blackwater streams running through *Mauritia flexuosa* palm swamps (aguajales) in the Peruvian Amazon. It is found mainly in pools and calm areas of streams 2 to 4 m wide lined with gallery forest, 20 to 60 cm deep.\n\nThe current there is weak, the bottom sandy or stony, cluttered with plant debris. It stays near the banks, where vegetation provides shelter from predators.",
+        "comportement": "A shoaling fish, it swims near the surface in groups of 20 to 80 in the wild. Its very small size means it should be kept in a species tank or one shared with tiny, peaceful species, with very fine live food.\n\nIt remains rare in the trade and poorly documented in the aquarium; keeping it in a large group, in soft, acidic water, best reproduces its natural conditions.",
+        "repartition": "Manu and Tambopata river basins, Peruvian Amazon (Madre de Dios)"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "4.jpg"
+      },
+      {
+        "fichier": "4.1.jpg"
+      },
+      {
+        "fichier": "4.2.jpg"
+      }
+    ]
+  },
+  {
+    "id": 134,
+    "slug": "dario-dario",
+    "nom_scientifique": "Dario dario",
+    "nom_commun": {
+      "fr": "Dario dario",
+      "en": "Scarlet badis"
+    },
+    "genre": "Dario",
+    "famille": "Badidae",
+    "classification": "Anabantiformes › Badidae",
+    "auteur": "(Hamilton, 1822)",
+    "uicn": "DD",
+    "zone_geo": "Asie",
+    "type_eau": "douce",
+    "regime": "carnivore et planctophage",
+    "mode_vie": "couple",
+    "comportement": "peu agressif",
+    "robustesse": "tolérant",
+    "courant": "stagnant",
+    "disponibilite": "occasionnel",
+    "taille_cm": 2.0,
+    "longevite_ans": 6,
+    "litrage_mini": 30,
+    "nb_individus_mini": 2,
+    "temperature": [
+      22,
+      26
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      5.0,
+      15.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Décrit en 1822 par Francis Hamilton, le badis écarlate est l'un des plus petits poissons perciformes : le mâle mesure environ 2 cm. Son nom vient de *darhi*, son nom en bengali. Le mâle adulte, rouge vif barré de bleu irisé, a des nageoires pelviennes et dorsales bordées de bleu ; la femelle est terne.\n\nIl a longtemps été placé dans le genre *Badis* : une révision de Sven Kullander et Ralf Britz en 2002 a créé pour lui le genre *Dario* et désigné un néotype, faute de spécimen original. L'UICN le classe en « données insuffisantes ».",
+        "habitat": "Il vit dans les affluents du Brahmapoutre, au Bengale-Occidental et en Assam ; le néotype provient de la rivière Janali, dans le district de Kokrajhar.\n\nIl habite des ruisseaux peu profonds (30 à 70 cm) à l'eau cristalline, sur fond de sable et de gravier, avec une végétation aquatique dense (*Limnophila*, *Hygrophila*, *Vallisneria*, *Rotala*). En saison sèche, l'eau y est autour de 26 °C.",
+        "comportement": "Lent et discret, il se fait intimider et devancer par des compagnons plus gros : un bac spécifique ou partagé avec de petits poissons de pleine eau lui convient. Les mâles rivaux sont très agressifs entre eux ; on maintient un couple ou un mâle avec plusieurs femelles, sauf dans un bac spacieux avec des territoires bien séparés.\n\nMicro-prédateur, il refuse souvent les aliments secs et réclame nauplies d'artémias, daphnies ou micro-vers. Il pond sur un support, en couple temporaire. Le commerce ne propose souvent que des mâles.",
+        "repartition": "Affluents du Brahmapoutre au Bengale-Occidental et en Assam (Inde), peut-être au Bhoutan"
+      },
+      "en": {
+        "presentation": "Described in 1822 by Francis Hamilton, the scarlet badis is one of the smallest perciform fish: the male measures about 2 cm. Its name comes from *darhi*, its Bengali name. The adult male, bright red barred with iridescent blue, has pelvic and dorsal fins edged in blue; the female is drab.\n\nIt was long placed in the genus *Badis*: a 2002 revision by Sven Kullander and Ralf Britz created the genus *Dario* for it and designated a neotype, as no original specimen existed. The IUCN lists it as data deficient.",
+        "habitat": "It lives in tributaries of the Brahmaputra, in West Bengal and Assam; the neotype comes from the Janali River, in Kokrajhar district.\n\nIt inhabits shallow streams (30 to 70 cm) with crystal-clear water, over sand and gravel, with dense aquatic vegetation (*Limnophila*, *Hygrophila*, *Vallisneria*, *Rotala*). In the dry season the water there is around 26 °C.",
+        "comportement": "Slow and discreet, it is intimidated and outcompeted by larger tankmates: a species tank or one shared with small midwater fish suits it. Rival males are very aggressive towards each other; keep a pair or one male with several females, except in a spacious tank with well-separated territories.\n\nA micropredator, it often refuses dry food and needs brine shrimp nauplii, daphnia or microworms. It spawns on a surface, in a temporary pair. Shops often offer only males.",
+        "repartition": "Tributaries of the Brahmaputra in West Bengal and Assam (India), perhaps Bhutan"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "134.jpg"
+      },
+      {
+        "fichier": "134.1.jpg"
+      },
+      {
+        "fichier": "134.2.jpg"
+      }
+    ]
+  },
+  {
+    "id": 269,
+    "slug": "phenacogrammus-interruptus",
+    "nom_scientifique": "Phenacogrammus interruptus",
+    "nom_commun": {
+      "fr": "Tétra du Congo",
+      "en": "Congo tetra"
+    },
+    "genre": "Phenacogrammus",
+    "famille": "Alestidae",
+    "classification": "Characiformes › Alestidae",
+    "auteur": "(Boulenger, 1899)",
+    "uicn": "LC",
+    "zone_geo": "Afrique",
+    "type_eau": "douce",
+    "regime": "omnivore",
+    "mode_vie": "banc",
+    "comportement": "pacifique",
+    "robustesse": "robuste",
+    "courant": "doux",
+    "disponibilite": "courant",
+    "taille_cm": 8.0,
+    "longevite_ans": 8,
+    "litrage_mini": 140,
+    "nb_individus_mini": 8,
+    "temperature": [
+      23,
+      28
+    ],
+    "ph": [
+      6.0,
+      7.5
+    ],
+    "gh": [
+      3.0,
+      18.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Le tétra du Congo est souvent vendu jeune, gris et terne, à 4 cm, et passe inaperçu. Une fois adulte, il se pare de reflets irisés et les mâles développent de longues nageoires frangées spectaculaires. La plupart des poissons du commerce sont élevés en Extrême-Orient et en Europe de l'Est.",
+        "habitat": "Les populations sauvages vivent dans une partie du bassin du Congo, où elles se nourrissent de petits vers, d'insectes, de crustacés et d'algues.",
+        "comportement": "Paisible, mais sa nage active et sa taille peuvent effrayer les espèces timides. On l'associe à d'autres tétras, arcs-en-ciel, Corydoras, Loricariidés, Synodontis et cichlidés calmes (Pelvicachromis, Cleithracara), jamais à des mordilleurs ni à des espèces turbulentes. Craintif, il faut le garder en groupe. Sensible à la qualité de l'eau, qui conditionne ses nageoires et ses couleurs. Proies vivantes et congelées en bonne part.",
+        "repartition": "Bas et moyen bassin du Congo : République démocratique du Congo et République du Congo"
+      },
+      "en": {
+        "presentation": "The Congo tetra is often sold young, grey and dull, at 4 cm, and goes unnoticed. Once adult it takes on iridescent highlights and males develop spectacular long, fringed fins. Most fish in the trade are bred in the Far East and Eastern Europe.",
+        "habitat": "Wild populations live in part of the Congo basin, where they feed on small worms, insects, crustaceans and algae.",
+        "comportement": "Peaceful, but its active swimming and size can frighten shy species. Keep it with other tetras, rainbowfish, Corydoras, Loricariidae, Synodontis and calm cichlids (Pelvicachromis, Cleithracara), never with fin nippers or boisterous species. Timid, it must be kept in a group. Sensitive to water quality, which determines the state of its fins and colours. A good share of live and frozen prey.",
+        "repartition": "Lower and middle Congo basin: Democratic Republic of the Congo and Republic of the Congo"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "phenacogrammus-interruptus-1.jpg",
+        "auteur": "Phalinn Ooi from Kuala Lumpur, Malaysia",
+        "licence": "CC BY 2.0",
+        "licence_url": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:London_Aquarium_(539798297).jpg"
+      },
+      {
+        "fichier": "phenacogrammus-interruptus-2.jpg",
+        "auteur": "Tylwyth Eldar",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Oniria_-_Poisson_32.jpg"
+      },
+      {
+        "fichier": "phenacogrammus-interruptus-3.jpg",
+        "auteur": "Tylwyth Eldar",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Oniria_-_Poisson_29.jpg"
+      }
+    ]
+  },
+  {
+    "id": 271,
+    "slug": "platydoras-armatulus",
+    "nom_scientifique": "Platydoras armatulus",
+    "nom_commun": {
+      "fr": "Poisson-chat rayé",
+      "en": "Striped Raphael catfish"
+    },
+    "genre": "Platydoras",
+    "famille": "Doradidae",
+    "classification": "Siluriformes › Doradidae",
+    "auteur": "(Valenciennes, 1840)",
+    "uicn": "LC",
+    "zone_geo": "Amérique du Sud",
+    "type_eau": "douce",
+    "regime": "carnivore et omnivore",
+    "mode_vie": "petit groupe",
+    "comportement": "peu agressif",
+    "robustesse": "très robuste",
+    "courant": "stagnant, doux",
+    "disponibilite": "courant",
+    "taille_cm": 24.0,
+    "longevite_ans": 12,
+    "litrage_mini": 140,
+    "nb_individus_mini": 3,
+    "temperature": [
+      24,
+      30
+    ],
+    "ph": [
+      5.8,
+      7.5
+    ],
+    "gh": [
+      2.0,
+      20.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Ce poisson-chat rayé noir et blanc, aussi appelé « poisson-chat qui parle », émet des grincements audibles en frottant ses épines pectorales. Robuste et tolérant, il passe pour un poisson de débutant, mais sa discrétion, sa taille adulte (24 cm) et son goût pour les petits poissons le réservent aux bacs de grandes espèces.",
+        "habitat": "Il vit dans les eaux lentes ou stagnantes (affluents, criques, marais), en général abrité parmi les racines ou la végétation immergée.",
+        "comportement": "Totalement pacifique, mais il mange les petits poissons : on l'associe à des espèces paisibles trop grandes pour lui (characidés moyens, cyprinidés, anabantoïdes, cichlidés, poissons-chats non territoriaux). Il tolère ses congénères, qui partagent souvent le même abri le jour. Omnivore : pastilles coulantes et proies vivantes ou congelées, distribuées après l'extinction des lumières.",
+        "repartition": "Bassin du Paraná-Paraguay (Argentine, Bolivie, Brésil, Paraguay, Uruguay) ; Seriously Fish lui attribue une aire bien plus vaste (Orénoque, Amazonie, Guyanes)"
+      },
+      "en": {
+        "presentation": "This black-and-white striped catfish, also called the “talking catfish”, makes audible creaking sounds by rubbing its pectoral spines. Hardy and tolerant, it is seen as a beginner's fish, but its secretive habits, its adult size (24 cm) and its taste for small fish make it best suited to tanks of large species.",
+        "habitat": "It lives in slow or still water (tributaries, creeks, marshes), usually sheltering among roots or submerged vegetation.",
+        "comportement": "Completely peaceful, but it eats small fish: keep it with peaceful species too large for it (medium characins, cyprinids, anabantoids, cichlids, non-territorial catfish). It tolerates its own kind, which often share the same shelter by day. An omnivore: sinking tablets and live or frozen prey, given after the lights go out.",
+        "repartition": "Paraná–Paraguay basin (Argentina, Bolivia, Brazil, Paraguay, Uruguay); Seriously Fish gives it a much wider range (Orinoco, Amazonia, the Guianas)"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "platydoras-armatulus-1.jpg",
+        "auteur": "Kacper Aleksander",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Platydoras_armatulus.jpg"
+      },
+      {
+        "fichier": "platydoras-armatulus-2.jpg",
+        "auteur": "Kacper Aleksander",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Parmatulus.jpg"
+      },
+      {
+        "fichier": "platydoras-armatulus-3.jpg",
+        "auteur": "Astellar87",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Platydoras_armatulus_2.jpg"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "slug": "epalzeorhynchos-bicolor",
+    "nom_scientifique": "Epalzeorhynchos bicolor",
+    "nom_commun": {
+      "fr": "Labéo",
+      "en": "Red-tailed black shark"
+    },
+    "genre": "Epalzeorhynchos",
+    "famille": "Cyprinidae",
+    "classification": "Cypriniformes › Cyprinidae",
+    "auteur": "(Smith, 1931)",
+    "uicn": "CR",
+    "zone_geo": "Asie",
+    "type_eau": "douce",
+    "regime": "omnivore",
+    "mode_vie": "solitaire",
+    "comportement": "moyennement agressif",
+    "robustesse": "robuste",
+    "courant": "modéré",
+    "disponibilite": "courant",
+    "taille_cm": 16.0,
+    "longevite_ans": 15,
+    "litrage_mini": 300,
+    "nb_individus_mini": 1,
+    "temperature": [
+      22,
+      26
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      8.0,
+      15.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Décrit en 1931 par le zoologiste américain Hugh M. Smith, le labéo bicolore (ou « requin à queue rouge ») associe un corps noir velouté à une queue rouge vif. Longtemps classé dans le genre *Labeo*, d'où son nom commun, il appartient aujourd'hui au genre *Epalzeorhynchos*.\n\nC'est l'un des poissons d'aquarium les plus menacés : déclaré éteint en 1996, il a été retrouvé en 2011 dans le bassin du Chao Phraya, puis en 2014 dans le Mae Klong. Il est classé « en danger critique » par l'UICN. Les dizaines de milliers de poissons exportés chaque année proviennent tous d'élevages, où la ponte est déclenchée par hormones.",
+        "habitat": "Il était abondant au début du 20e siècle dans le bas Mae Klong, le bas Chao Phraya et le Bangpakong, qui se jettent au fond du golfe de Thaïlande. Il vit dans les rivières principales et, à la saison des pluies, gagne les plaines et forêts inondées ; les barrages, la pollution et l'aménagement des cours d'eau ont coupé ces migrations.\n\nLe spécimen retrouvé dans le Mae Klong a été capturé dans un tronçon d'eau claire et courante de plus d'un mètre de profondeur, sur fond de sable et de gros rochers.",
+        "comportement": "Souvent vendu comme poisson communautaire, il n'en est pas un : discret jeune, il devient de plus en plus territorial en grandissant et peut harceler les espèces qui lui ressemblent (autres labéos, *Crossocheilus*, *Garra*). Un seul individu par bac, dans un aquarium spacieux et structuré, est la règle.\n\nIl broute le biofilm des surfaces (algues, petits crustacés, larves d'insectes) mais n'est pas un bon mangeur d'algues. Il peut vivre plus de 15 ans. Sa reproduction n'a pas été obtenue en aquarium d'amateur.",
+        "repartition": "Endémique de Thaïlande : bassins du Chao Phraya, du Mae Klong et du Bangpakong"
+      },
+      "en": {
+        "presentation": "Described in 1931 by the American zoologist Hugh M. Smith, the red-tailed black shark combines a velvety black body with a bright red tail. Long placed in the genus *Labeo*, it now belongs to the genus *Epalzeorhynchos*.\n\nIt is one of the most threatened aquarium fish: declared extinct in 1996, it was found again in 2011 in the Chao Phraya basin, then in 2014 in the Mae Klong. The IUCN lists it as critically endangered. The tens of thousands of fish exported every year all come from farms, where spawning is induced with hormones.",
+        "habitat": "It was abundant in the early 20th century in the lower Mae Klong, the lower Chao Phraya and the Bangpakong, which flow into the head of the Gulf of Thailand. It lives in the main rivers and, in the rainy season, moves into flooded plains and forests; dams, pollution and river engineering have cut off these migrations.\n\nThe specimen found in the Mae Klong was caught in a stretch of clear, flowing water more than a metre deep, over sand and large boulders.",
+        "comportement": "Often sold as a community fish, it is not one: discreet when young, it becomes more and more territorial as it grows and may harass species that look like it (other sharks, *Crossocheilus*, *Garra*). The rule is one fish per tank, in a spacious, well-structured aquarium.\n\nIt grazes the biofilm on surfaces (algae, small crustaceans, insect larvae) but is not a good algae eater. It can live for more than 15 years. It has not been bred in hobby aquariums.",
+        "repartition": "Endemic to Thailand: Chao Phraya, Mae Klong and Bangpakong basins"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "epalzeorhynchos-bicolor-1.jpg",
+        "auteur": "Astellar87",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Epalzeorhynchos_bicolor1.jpg"
+      },
+      {
+        "fichier": "epalzeorhynchos-bicolor-2.jpg",
+        "auteur": "The original uploader was Caveman99 at German Wikipedia .",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Epalzeorhynchos_bicolor.jpg"
+      },
+      {
+        "fichier": "epalzeorhynchos-bicolor-3.jpg",
+        "auteur": "Astellar87",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Epalzeorhynchos_bicolor2.jpg"
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "slug": "pangio-kuhlii",
+    "nom_scientifique": "Pangio kuhlii",
+    "nom_commun": {
+      "fr": "Kuhli",
+      "en": "Kuhli loach"
+    },
+    "genre": "Pangio",
+    "famille": "Cobitidae",
+    "classification": "Cypriniformes › Cobitidae",
+    "auteur": "(Valenciennes, 1846)",
+    "uicn": "LC",
+    "zone_geo": "Asie",
+    "type_eau": "douce",
+    "regime": "omnivore",
+    "mode_vie": "petit groupe",
+    "comportement": "pacifique",
+    "robustesse": "tolérant",
+    "courant": "doux",
+    "disponibilite": "très courant",
+    "taille_cm": 10.0,
+    "longevite_ans": 16,
+    "litrage_mini": 120,
+    "nb_individus_mini": 6,
+    "temperature": [
+      24,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.0
+    ],
+    "gh": [
+      1.0,
+      8.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Décrit en 1846 par Achille Valenciennes, le kuhli (ou « loche coolie ») est une petite loche anguilliforme jaune orangé barrée de bandes sombres. Son nom honore le naturaliste allemand Heinrich Kuhl, mort à Java en 1821.\n\nSon identité est embrouillée : le vrai *P. kuhlii* viendrait de Java, alors que la plupart des « kuhlis » vendus sont *P. semicincta*, de Malaisie, Sumatra et Bornéo. Ce groupe forme probablement un complexe d'espèces proches, avec au moins trois lignées génétiques identifiées.",
+        "habitat": "Ces loches vivent dans les parties calmes et peu profondes des ruisseaux forestiers, les marais, les bras morts et les canaux, souvent liés aux forêts de tourbe, en eau noire ou claire.\n\nL'eau y est ombragée, quasi dépourvue de minéraux et parfois très acide (pH jusqu'à 3 ou 4). Le fond de tourbe, de vase ou de sable est couvert de feuilles mortes, où les kuhlis se regroupent en grand nombre.",
+        "comportement": "Totalement paisible, il ne s'en prend jamais à ses compagnons, mais peut manger œufs et alevins. Grégaire, il se regroupe au repos dans une même cachette : un groupe d'au moins 5 à 6 individus est recommandé.\n\nNocturne et discret, il fouille le sable fin en le filtrant par la bouche et les ouïes pour en extraire larves et petits crustacés. Il s'échappe par la moindre ouverture et doit être maintenu dans un bac couvert. Sa reproduction en aquarium reste mal documentée.",
+        "repartition": "Îles de la Sonde (Java, Sumatra, Bornéo) et péninsule malaise"
+      },
+      "en": {
+        "presentation": "Described in 1846 by Achille Valenciennes, the kuhli (or “coolie loach”) is a small, eel-like, orange-yellow loach barred with dark bands. Its name honours the German naturalist Heinrich Kuhl, who died on Java in 1821.\n\nIts identity is muddled: the true *P. kuhlii* is thought to come from Java, while most “kuhlis” sold are *P. semicincta*, from Malaysia, Sumatra and Borneo. This group is probably a complex of closely related species, with at least three genetic lineages identified.",
+        "habitat": "These loaches live in calm, shallow parts of forest streams, marshes, oxbows and canals, often linked to peat forests, in black or clear water.\n\nThe water there is shaded, almost free of minerals and sometimes very acidic (pH as low as 3 or 4). The bottom of peat, mud or sand is covered in dead leaves, where kuhlis gather in large numbers.",
+        "comportement": "Totally peaceful, it never bothers its companions, but may eat eggs and fry. Gregarious, it gathers in the same hiding place to rest: a group of at least 5 to 6 is recommended.\n\nNocturnal and discreet, it sifts the fine sand through its mouth and gills to extract larvae and small crustaceans. It escapes through the smallest gap and must be kept in a covered tank. Its breeding in the aquarium remains poorly documented.",
+        "repartition": "Sunda Islands (Java, Sumatra, Borneo) and Malay Peninsula"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "pangio-kuhlii-1.jpg",
+        "auteur": "Iidkk",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kuhli_loach_in_aquarium.jpg"
+      },
+      {
+        "fichier": "pangio-kuhlii-2.jpg",
+        "auteur": "Robert Mollik",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:JugendlichesDornauge.jpg"
+      },
+      {
+        "fichier": "pangio-kuhlii-3.jpg",
+        "auteur": "Bonhilda at English Wikipedia",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Kuhli_loaches.jpg"
+      }
+    ]
+  },
+  {
+    "id": 160,
+    "slug": "bedotia-madagascariensis",
+    "nom_scientifique": "Bedotia madagascariensis",
+    "nom_commun": {
+      "fr": "Arc-en-ciel de Madagascar",
+      "en": "Madagascar rainbowfish"
+    },
+    "genre": "Bedotia",
+    "famille": "Bedotiidae",
+    "classification": "Atheriniformes › Bedotiidae",
+    "auteur": "Regan, 1903",
+    "uicn": "EN",
+    "zone_geo": "Afrique",
+    "type_eau": "douce",
+    "regime": "carnivore",
+    "mode_vie": "banc",
+    "comportement": "pacifique",
+    "robustesse": "robuste",
+    "courant": "doux, modéré",
+    "disponibilite": "peu courant",
+    "taille_cm": 10.0,
+    "longevite_ans": 8,
+    "litrage_mini": 140,
+    "nb_individus_mini": 8,
+    "temperature": [
+      23,
+      32
+    ],
+    "ph": [
+      4.5,
+      7.5
+    ],
+    "gh": [
+      0.0,
+      15.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Importé dès les années 1950, cet arc-en-ciel malgache est encore souvent vendu sous le nom de *Bedotia geayi*, une espèce voisine du bassin de la Mananjary. Il est classé en danger.",
+        "habitat": "Il vit dans des ruisseaux clairs et ombragés de basse altitude, aux eaux très douces et au courant modéré, et parfois dans des marais d'eaux noires acides. Là où le milieu est découvert ou trouble, il a été remplacé par des espèces introduites (gambusies, platys).",
+        "comportement": "Paisible et peu exigeant, c'est un poisson de banc qui cohabite avec arcs-en-ciel, barbus, characidés, cichlidés paisibles et poissons-chats, mais pas avec d'autres Bedotia (hybridations). Il mange surtout des insectes : proies vivantes ou congelées et aliments secs de qualité.",
+        "repartition": "Est de Madagascar : bas cours des rivières entre l'Ivoloina (près de Toamasina) et Vatomandry"
+      },
+      "en": {
+        "presentation": "Imported as early as the 1950s, this Malagasy rainbowfish is still often sold as *Bedotia geayi*, a related species from the Mananjary basin. It is listed as endangered.",
+        "habitat": "It lives in clear, shaded lowland streams with very soft water and a moderate current, and sometimes in acidic blackwater marshes. Where the habitat is open or murky, it has been replaced by introduced species (mosquitofish, platies).",
+        "comportement": "Peaceful and undemanding, it is a shoaling fish that lives with rainbowfish, barbs, characins, peaceful cichlids and catfish, but not with other Bedotia (hybrids). It mainly eats insects: live or frozen prey and good-quality dry food.",
+        "repartition": "Eastern Madagascar: lower reaches of rivers between the Ivoloina (near Toamasina) and Vatomandry"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "bedotia-madagascariensis-1.jpg",
+        "auteur": "Loiselle P. V., Rodriguez D.",
+        "licence": "CC BY 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bedotia_madagascariensis.png"
+      },
+      {
+        "fichier": "bedotia-madagascariensis-2.jpg",
+        "auteur": "Stan Shebs",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bedotia_geayi_1.jpg"
+      },
+      {
+        "fichier": "bedotia-madagascariensis-3.jpg",
+        "auteur": "Manuel M.",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bedotia_madagascariensis.jpg"
+      }
+    ]
+  },
+  {
+    "id": 152,
+    "slug": "apteronotus-albifrons",
+    "nom_scientifique": "Apteronotus albifrons",
+    "nom_commun": {
+      "fr": "Poisson-couteau noir",
+      "en": "Black ghost knifefish"
+    },
+    "genre": "Apteronotus",
+    "famille": "Apteronotidae",
+    "classification": "Gymnotiformes › Apteronotidae",
+    "auteur": "(Linnaeus, 1766)",
+    "uicn": "LC",
+    "zone_geo": "Amérique du Sud",
+    "type_eau": "douce",
+    "regime": "carnivore",
+    "mode_vie": "solitaire",
+    "comportement": "peu agressif",
+    "robustesse": "sensible",
+    "courant": "modéré, fort",
+    "disponibilite": "courant",
+    "taille_cm": 50.0,
+    "longevite_ans": 15,
+    "litrage_mini": 800,
+    "nb_individus_mini": 1,
+    "temperature": [
+      23,
+      28
+    ],
+    "ph": [
+      6.0,
+      8.0
+    ],
+    "gh": [
+      5.0,
+      10.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Ce poisson-couteau noir à taches blanches nage dans toutes les directions en faisant onduler sa longue nageoire ventrale. Il émet de faibles décharges électriques et perçoit son environnement grâce à des électrorécepteurs répartis sur tout le corps. Souvent vendu à 10 cm, il peut atteindre une grande taille.",
+        "habitat": "Il vit dans les ruisseaux et rivières au courant rapide, le plus souvent sur fond de sable, et gagne les forêts inondées pendant la saison des pluies. Il est nocturne.",
+        "comportement": "Paisible jusqu'à la timidité, il mange pourtant les petits poissons en grandissant : ses compagnons doivent dépasser une quinzaine de centimètres (Geophagus, Satanoperca, scalaires, discus). Prédateur d'insectes et de vers, il réclame des proies vivantes ou congelées. Son adulte exige un très grand aquarium, une forte filtration et une eau impeccable.",
+        "repartition": "Amérique du Sud, du Venezuela au Paraguay : bassins de l'Orénoque, de l'Amazone et du Paraná"
+      },
+      "en": {
+        "presentation": "This black knifefish with white markings swims in every direction by rippling its long ventral fin. It gives off weak electric discharges and senses its surroundings through electroreceptors spread over its whole body. Often sold at 10 cm, it can grow large.",
+        "habitat": "It lives in fast-flowing streams and rivers, most often over sand, and moves into flooded forest during the rainy season. It is nocturnal.",
+        "comportement": "Peaceful to the point of shyness, it nonetheless eats small fish as it grows: its companions must exceed about fifteen centimetres (Geophagus, Satanoperca, angelfish, discus). A predator of insects and worms, it needs live or frozen prey. The adult requires a very large aquarium, strong filtration and spotless water.",
+        "repartition": "South America, from Venezuela to Paraguay: Orinoco, Amazon and Paraná basins"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "apteronotus-albifrons-1.jpg",
+        "auteur": "Vassil",
+        "licence": "CC0",
+        "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Apteronotus_albifrons_Aquarium_tropical_du_Palais_de_la_Porte_Dor%C3%A9e_10_04_2016_1.jpg"
+      },
+      {
+        "fichier": "apteronotus-albifrons-2.jpg",
+        "auteur": "G.Garitan",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gymnarque_Salle_nautilus_1006005.jpg"
+      },
+      {
+        "fichier": "apteronotus-albifrons-3.jpg",
+        "auteur": "Vassil",
+        "licence": "CC0",
+        "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Apteronotus_albifrons_Aquarium_tropical_du_Palais_de_la_Porte_Dor%C3%A9e_10_04_2016_2.jpg"
+      }
+    ]
+  },
+  {
+    "id": 270,
+    "slug": "pimelodus-pictus",
+    "nom_scientifique": "Pimelodus pictus",
+    "nom_commun": {
+      "fr": "Pimelodus ange",
+      "en": "Pictus catfish"
+    },
+    "genre": "Pimelodus",
+    "famille": "Pimelodidae",
+    "classification": "Siluriformes › Pimelodidae",
+    "auteur": "Steindachner, 1876",
+    "uicn": "LC",
+    "zone_geo": "Amérique du Sud",
+    "type_eau": "douce",
+    "regime": "carnivore",
+    "mode_vie": "petit groupe",
+    "comportement": "prédateur",
+    "robustesse": "sensible",
+    "courant": "doux, modéré",
+    "disponibilite": "courant",
+    "taille_cm": 12.0,
+    "longevite_ans": 8,
+    "litrage_mini": 300,
+    "nb_individus_mini": 3,
+    "temperature": [
+      22,
+      25
+    ],
+    "ph": [
+      5.8,
+      6.8
+    ],
+    "gh": [
+      1.0,
+      15.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Ce poisson-chat ange argenté à pois noirs, aux très longs barbillons, est souvent vendu comme poisson de fond pour bac communautaire de petites espèces, ce qui a coûté la vie à d'innombrables néons et guppys. Il vit en moyenne 4 à 8 ans en captivité ; un individu a atteint 18 ans.",
+        "habitat": "Il vit en eau peu profonde et courante sur fond de sable ou de vase, dans les grandes rivières comme dans leurs affluents.",
+        "comportement": "Assez paisible, mais prédateur : il ne convient qu'aux grands bacs avec des poissons impossibles à avaler. Très actif, surtout la nuit, il peut aussi déranger les espèces lentes comme beaucoup de cichlidés avec ses barbillons. Il vit mieux en groupe. Il mange de tout avec avidité : proies vivantes ou congelées, vers et aliments coulants. Ses épines peuvent piquer à la manipulation.",
+        "repartition": "Bassins de l'Amazone et de l'Orénoque : Colombie, Venezuela, Pérou, Brésil"
+      },
+      "en": {
+        "presentation": "This silvery angel catfish with black spots and very long barbels is often sold as a bottom fish for community tanks of small species, which has cost the lives of countless neons and guppies. It lives 4 to 8 years on average in captivity; one fish reached 18 years.",
+        "habitat": "It lives in shallow, flowing water over sand or mud, in large rivers as well as their tributaries.",
+        "comportement": "Fairly peaceful, but a predator: it only suits large tanks with fish that cannot be swallowed. Very active, especially at night, it can also disturb slow species such as many cichlids with its barbels. It does better in a group. It eats everything greedily: live or frozen prey, worms and sinking food. Its spines can sting when handled.",
+        "repartition": "Amazon and Orinoco basins: Colombia, Venezuela, Peru, Brazil"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "pimelodus-pictus-1.jpg",
+        "auteur": "5snake5",
+        "licence": "CC0",
+        "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Pimelodus_pictus_-_Engel-Antennenwels.jpg"
+      },
+      {
+        "fichier": "pimelodus-pictus-2.jpg",
+        "auteur": "5snake5",
+        "licence": "CC0",
+        "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Pimelodus_pictus_lateral.jpg"
+      },
+      {
+        "fichier": "pimelodus-pictus-3.jpg",
+        "auteur": "Oeoi",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pimelodus_pictus_25cm_2.jpg"
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "slug": "pterophyllum-scalare",
+    "nom_scientifique": "Pterophyllum scalare",
+    "nom_commun": {
+      "fr": "Scalaire",
+      "en": "Angelfish"
+    },
+    "genre": "Pterophyllum",
+    "famille": "Cichlidae américain",
+    "classification": "Cichliformes › Cichlidae",
+    "auteur": "(Schultze, 1823)",
+    "uicn": "LC",
+    "zone_geo": "Amérique du Sud",
+    "type_eau": "douce",
+    "regime": "carnivore",
+    "mode_vie": "banc",
+    "comportement": "peu agressif",
+    "robustesse": "tolérant",
+    "courant": "doux",
+    "disponibilite": "très courant",
+    "taille_cm": 15.0,
+    "longevite_ans": 9,
+    "litrage_mini": 300,
+    "nb_individus_mini": 6,
+    "temperature": [
+      24,
+      26
+    ],
+    "ph": [
+      6.0,
+      7.2
+    ],
+    "gh": [
+      6.0,
+      9.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Décrit en 1823 par le naturaliste allemand Schultze, le scalaire est l'un des poissons tropicaux les plus célèbres. Son corps très haut et aplati, prolongé par de longues nageoires dorsale et anale, lui permet de se glisser entre les tiges et les racines verticales de son milieu naturel ; ses bandes sombres verticales complètent ce camouflage.\n\nLes poissons du commerce sont presque tous issus d'élevages d'Asie et d'Europe de l'Est, qui ont produit de nombreuses variétés (marbré, doré, voile, noir). Il atteint 15 cm de long et davantage en hauteur.",
+        "habitat": "Il est répandu dans le bassin amazonien au Pérou, en Colombie et au Brésil, le long de l'Ucayali, du Solimões et de l'Amazone, ainsi que dans les rivières de l'Amapá, l'Oyapock en Guyane et l'Essequibo au Guyana.\n\nIl vit dans les marais et les zones inondées où la végétation aquatique et riveraine est dense, en eau claire ou limoneuse ; sa couleur est plus intense en eau claire. L'eau est chaude (24 à 30 °C), douce et légèrement acide.",
+        "comportement": "Globalement paisible, il peut se quereller avec ses congénères et mange volontiers les petits poissons comme les néons. Les jeunes vivent en groupe ; à maturité, des couples se forment et deviennent territoriaux pendant la reproduction.\n\nIl se nourrit de petits crustacés et d'invertébrés aquatiques. Le couple pond sur une surface verticale (feuille large, pierre, vitre), puis garde les œufs et les alevins avec soin. Les sexes sont difficiles à distinguer en dehors de la ponte.",
+        "repartition": "Bassin de l'Amazone (Pérou, Colombie, Brésil), fleuves de l'Amapá, Oyapock (Guyane) et Essequibo (Guyana)"
+      },
+      "en": {
+        "presentation": "Described in 1823 by the German naturalist Schultze, the angelfish is one of the most famous tropical fish. Its very tall, flattened body, extended by long dorsal and anal fins, lets it slip between the vertical stems and roots of its natural habitat; its dark vertical bands complete the camouflage.\n\nFish in the trade almost all come from farms in Asia and Eastern Europe, which have produced many varieties (marbled, golden, veil, black). It reaches 15 cm in length and more in height.",
+        "habitat": "It is widespread in the Amazon basin in Peru, Colombia and Brazil, along the Ucayali, Solimões and Amazon, as well as in the rivers of Amapá, the Oyapock in French Guiana and the Essequibo in Guyana.\n\nIt lives in marshes and flooded areas with dense aquatic and bank vegetation, in clear or silty water; its colour is more intense in clear water. The water is warm (24 to 30 °C), soft and slightly acidic.",
+        "comportement": "Generally peaceful, it may quarrel with its own kind and readily eats small fish such as neons. Young fish live in groups; at maturity pairs form and become territorial when breeding.\n\nIt feeds on small crustaceans and aquatic invertebrates. The pair spawns on a vertical surface (broad leaf, stone, glass), then carefully guards the eggs and fry. The sexes are hard to tell apart outside spawning.",
+        "repartition": "Amazon basin (Peru, Colombia, Brazil), rivers of Amapá, Oyapock (French Guiana) and Essequibo (Guyana)"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "pterophyllum-scalare-1.jpg",
+        "auteur": "Tobias Niepel",
+        "licence": "CC BY 2.0",
+        "licence_url": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Aquarium_at_Amsterdam_Zoo_-_Artis_(25673518534).jpg"
+      },
+      {
+        "fichier": "pterophyllum-scalare-2.jpg",
+        "auteur": "Cedricguppy - Loury Cédric",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pterophyllum_scalare_-_%22Rio_Nanay%22_-_souche_sauvage_-_Aqua_Porte_Dor%C3%A9e_04.JPG"
+      },
+      {
+        "fichier": "pterophyllum-scalare-3.jpg",
+        "auteur": "Cedricguppy - Loury Cédric",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pterophyllum_scalare_-_%22Rio_Nanay%22_-_souche_sauvage_-_Aqua_Porte_Dor%C3%A9e_02.JPG"
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "slug": "glossolepis-incisus",
+    "nom_scientifique": "Glossolepis incisus",
+    "nom_commun": {
+      "fr": "Poisson arc-en-ciel rouge",
+      "en": "Red rainbowfish"
+    },
+    "genre": "Glossolepis",
+    "famille": "Melanotaeniidae",
+    "classification": "Atheriniformes › Melanotaeniidae",
+    "auteur": "Weber, 1907",
+    "uicn": "EN",
+    "zone_geo": "Océanie",
+    "type_eau": "douce",
+    "regime": "omnivore",
+    "mode_vie": "banc",
+    "comportement": "pacifique",
+    "robustesse": "tolérant",
+    "courant": "doux",
+    "disponibilite": "occasionnel",
+    "taille_cm": 12.0,
+    "longevite_ans": 8,
+    "litrage_mini": 250,
+    "nb_individus_mini": 5,
+    "temperature": [
+      24,
+      29
+    ],
+    "ph": [
+      7.6,
+      8.2
+    ],
+    "gh": [
+      9.0,
+      19.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Décrit en 1907 par le zoologiste néerlandais Max Weber, l'arc-en-ciel rouge (FishBase écrit *Glossolepis incisa*) est l'un des plus grands arcs-en-ciel, jusqu'à 15 cm. Seuls les mâles adultes prennent cette couleur rouge intense, avec un dos très haut ; les femelles restent olive doré.\n\nIl est classé « en danger » par l'UICN : le lac Sentani subit la pollution d'une ville en croissance et l'introduction d'espèces étrangères.",
+        "habitat": "Il est endémique du lac Sentani, un lac de collines à environ 75 m d'altitude dans le nord de la Nouvelle-Guinée, relié à la mer par une petite rivière.\n\nLes bancs se tiennent près des zones à végétation dense. L'eau est dure et alcaline, chaude en surface (autour de 29 °C d'après les relevés), mais l'espèce s'adapte en aquarium à 24–28 °C.",
+        "comportement": "Très paisible mais rapide, il peut déranger les poissons lents. Craintif, il se sent mieux en banc d'au moins 6 à 8 individus ; les mâles montrent alors leurs plus belles couleurs.\n\nOmnivore peu difficile, il accepte aliments secs, congelés et vivants. Il se reproduit assez facilement : les œufs sont déposés dans les plantes fines ou une mousse de ponte, dans une eau légèrement dure et alcaline.",
+        "repartition": "Endémique du lac Sentani, près de Jayapura (Papouasie, Indonésie)"
+      },
+      "en": {
+        "presentation": "Described in 1907 by the Dutch zoologist Max Weber, the red rainbowfish (FishBase spells it *Glossolepis incisa*) is one of the largest rainbowfish, up to 15 cm. Only adult males take on this intense red colour, with a very high back; females stay golden olive.\n\nThe IUCN lists it as endangered: Lake Sentani suffers from the pollution of a growing city and the introduction of foreign species.",
+        "habitat": "It is endemic to Lake Sentani, a hill lake at about 75 m above sea level in northern New Guinea, connected to the sea by a small river.\n\nShoals stay near areas of dense vegetation. The water is hard and alkaline, warm at the surface (around 29 °C according to measurements), but the species adapts to 24–28 °C in the aquarium.",
+        "comportement": "Very peaceful but fast, it can disturb slow fish. Timid, it feels better in a shoal of at least 6 to 8; the males then show their finest colours.\n\nAn undemanding omnivore, it accepts dry, frozen and live food. It breeds fairly easily: the eggs are laid among fine-leaved plants or a spawning mop, in slightly hard, alkaline water.",
+        "repartition": "Endemic to Lake Sentani, near Jayapura (Papua, Indonesia)"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "glossolepis-incisus-1.jpg",
+        "auteur": "Chrumps",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Glossolepis_incisus.jpg"
+      },
+      {
+        "fichier": "glossolepis-incisus-2.jpg",
+        "auteur": "Emőke Dénes",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hal_-_Glossolepis_incisus_-_1.jpg"
+      },
+      {
+        "fichier": "glossolepis-incisus-3.jpg",
+        "auteur": "Горбунова М.С.",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Red_rainbowfish_in_the_Leningrad_zoo_2.jpg"
+      }
+    ]
+  },
+  {
+    "id": 259,
+    "slug": "parambassis-ranga",
+    "nom_scientifique": "Parambassis ranga",
+    "nom_commun": {
+      "fr": "Perche de verre",
+      "en": "Indian glassy fish"
+    },
+    "genre": "Parambassis",
+    "famille": "Ambassidae",
+    "classification": "Ovalentaria › Ambassidae",
+    "auteur": "Hamilton, 1822",
+    "uicn": "LC",
+    "zone_geo": "Asie",
+    "type_eau": "douce",
+    "regime": "carnivore",
+    "mode_vie": "banc",
+    "comportement": "pacifique",
+    "robustesse": "robuste",
+    "courant": "stagnant, doux",
+    "disponibilite": "courant",
+    "taille_cm": 8.0,
+    "longevite_ans": 8,
+    "litrage_mini": 90,
+    "nb_individus_mini": 6,
+    "temperature": [
+      20,
+      30
+    ],
+    "ph": [
+      6.5,
+      8.0
+    ],
+    "gh": [
+      8.0,
+      20.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "La perche de verre doit son nom à sa peau translucide qui laisse voir le squelette et les organes. Dans des fermes d'Asie, on lui a longtemps injecté des colorants fluorescents pour la vendre comme « poisson disco » : une pratique cruelle, la plupart des poissons ne survivant pas longtemps. Il faut refuser ces poissons colorés.",
+        "habitat": "Elle vit dans les eaux lentes ou stagnantes, en grand nombre à la saison des pluies, et prolifère dans les retenues. Elle se reproduit pendant les pluies, construit un nid et garde ses petits.",
+        "comportement": "Paisible et timide, elle ne doit pas vivre avec des espèces vives ou agressives. En eau douce, elle cohabite avec des barbus, vivipares, petits arcs-en-ciel et loches ; en eau saumâtre, avec des mollys, Brachygobius et Etroplus. Poisson de banc. Peu difficile, elle accepte la plupart des aliments vivants, congelés et secs.",
+        "repartition": "Asie du Sud et du Sud-Est : Pakistan, Inde, Népal, Bangladesh, Myanmar, Thaïlande, Malaisie"
+      },
+      "en": {
+        "presentation": "The glassfish owes its name to its translucent skin, through which its skeleton and organs can be seen. In Asian farms it was long injected with fluorescent dyes to be sold as “disco fish”: a cruel practice, as most of the fish did not survive for long. These coloured fish should be refused.",
+        "habitat": "It lives in slow or still water, in large numbers in the rainy season, and thrives in reservoirs. It breeds during the rains, builds a nest and guards its young.",
+        "comportement": "Peaceful and shy, it should not live with lively or aggressive species. In fresh water it lives with barbs, livebearers, small rainbowfish and loaches; in brackish water, with mollies, Brachygobius and Etroplus. A shoaling fish. Undemanding, it accepts most live, frozen and dry foods.",
+        "repartition": "South and Southeast Asia: Pakistan, India, Nepal, Bangladesh, Myanmar, Thailand, Malaysia"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "parambassis-ranga-1.jpg",
+        "auteur": "opencage",
+        "licence": "CC BY-SA 2.5",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Parambassis_ranga_2.jpg"
+      },
+      {
+        "fichier": "parambassis-ranga-2.jpg",
+        "auteur": "Neale Monks",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Parambassis_ranga.jpg"
+      },
+      {
+        "fichier": "parambassis-ranga-3.jpg",
+        "auteur": "Togabi",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Parambassis_ranga01.jpg"
+      }
+    ]
+  },
+  {
+    "id": 295,
+    "slug": "telmatherina-ladigesi",
+    "nom_scientifique": "Telmatherina ladigesi",
+    "nom_commun": {
+      "fr": "Arc-en-ciel des Célèbes",
+      "en": "Celebes rainbowfish"
+    },
+    "genre": "Telmatherina",
+    "famille": "Telmatherinidae",
+    "classification": "Atheriniformes › Telmatherinidae",
+    "auteur": "(Ahl, 1936)",
+    "uicn": "VU",
+    "zone_geo": "Asie",
+    "type_eau": "douce",
+    "regime": "omnivore",
+    "mode_vie": "banc",
+    "comportement": "pacifique",
+    "robustesse": "robuste",
+    "courant": "doux",
+    "disponibilite": "courant",
+    "taille_cm": 8.0,
+    "longevite_ans": 8,
+    "litrage_mini": 80,
+    "nb_individus_mini": 8,
+    "temperature": [
+      22,
+      28
+    ],
+    "ph": [
+      7.0,
+      8.0
+    ],
+    "gh": [
+      10.0,
+      25.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "L'arc-en-ciel des Célèbes, aux nageoires jaunes à filaments noirs chez le mâle, est aujourd'hui la seule espèce du genre *Marosatherina*, mais reste cité sous le nom de *Telmatherina* dans une grande partie de la littérature. La surpêche pour l'aquariophilie l'a fait classer vulnérable ; il est heureusement élevé en masse.",
+        "habitat": "Il vit dans les ruisseaux clairs et lents des contreforts et dans les zones d'estuaire.",
+        "comportement": "Très paisible et de taille modeste, il convient à de nombreux bacs communautaires d'eau dure : arcs-en-ciel de taille comparable, vivipares, gobies d'eau douce, voire en eau saumâtre avec mollys et demi-becs. Assez craintif, il se sent bien mieux en banc d'au moins 6 à 8. Facile à nourrir : aliments secs, congelés et vivants variés pour de belles couleurs. Plantes nécessaires.",
+        "repartition": "Indonésie : sud de Sulawesi (anciennes Célèbes), région de Bantimurung"
+      },
+      "en": {
+        "presentation": "The Celebes rainbowfish, whose males have yellow fins with black filaments, is now the only species in the genus *Marosatherina*, but is still cited as *Telmatherina* in much of the literature. Overfishing for the hobby has led to it being listed as vulnerable; fortunately it is mass-bred.",
+        "habitat": "It lives in clear, slow foothill streams and in estuary areas.",
+        "comportement": "Very peaceful and of modest size, it suits many hard-water community tanks: rainbowfish of similar size, livebearers, freshwater gobies, or even brackish water with mollies and halfbeaks. Fairly timid, it feels much better in a shoal of at least 6 to 8. Easy to feed: varied dry, frozen and live foods for good colours. Plants are needed.",
+        "repartition": "Indonesia: southern Sulawesi (formerly Celebes), Bantimurung area"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "telmatherina-ladigesi-1.jpg",
+        "auteur": "Carlos Eduardo Joos",
+        "licence": "CC BY 2.0",
+        "licence_url": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Adult_male_of_a_CELEBES_RAINBOWFISH_Telmaterina_Ladigesi_MAROSATHERINA_LADIGESI_(51636246566).jpg"
+      },
+      {
+        "fichier": "telmatherina-ladigesi-2.jpg",
+        "auteur": "Carlos Eduardo Joos",
+        "licence": "CC BY 2.0",
+        "licence_url": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Adult_male_of_a_CELEBES_RAINBOWFISH_Telmaterina_Ladigesi_MAROSATHERINA_LADIGESI_(51636463238).jpg"
+      },
+      {
+        "fichier": "telmatherina-ladigesi-3.jpg",
+        "auteur": "Brent Tibbatts",
+        "licence": "CC BY 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Celebes_Rainbowfish.jpg"
+      }
+    ]
+  },
+  {
+    "id": 272,
+    "slug": "poecilia-velifera",
+    "nom_scientifique": "Poecilia velifera",
+    "nom_commun": {
+      "fr": "Molly voilé",
+      "en": "Yucatan molly"
+    },
+    "genre": "Poecilia",
+    "famille": "Poeciliidae",
+    "classification": "Cyprinodontiformes › Poeciliidae",
+    "auteur": "(Regan, 1914)",
+    "uicn": "VU",
+    "zone_geo": "Amérique centrale",
+    "type_eau": "douce",
+    "regime": "omnivore",
+    "mode_vie": "harem",
+    "comportement": "pacifique",
+    "robustesse": "robuste",
+    "courant": "doux",
+    "disponibilite": "courant",
+    "taille_cm": 15.0,
+    "longevite_ans": 12,
+    "litrage_mini": 130,
+    "nb_individus_mini": 4,
+    "temperature": [
+      22,
+      28
+    ],
+    "ph": [
+      7.0,
+      8.5
+    ],
+    "gh": [
+      15.0,
+      35.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Le molly voilé, aux mâles dotés d'une immense nageoire dorsale en voile, a donné de nombreuses variétés (albinos, noires, rouges), parfois croisées avec *P. latipinna*. La forme « ballon », déformée, est à éviter. Il est classé vulnérable dans la nature.",
+        "habitat": "Il vit dans les eaux côtières du Yucatán, douces à saumâtres, où il se nourrit d'invertébrés, de détritus et de végétaux.",
+        "comportement": "Paisible, il ne vit qu'avec des espèces supportant l'eau dure : xiphos, platys (pas d'autres mollys, qui s'hybrident), certains gouramis, Corydoras ou Loricariidés robustes, barbus et tétras, voire en eau saumâtre avec Etroplus et gobies. Omnivore : il accepte tout, mais demande une part de végétaux (épinards, concombre, paillettes végétales).",
+        "repartition": "Sud-est du Mexique : péninsule du Yucatán et bas Usumacinta ; introduit en Colombie, en Israël, à Singapour et à Taïwan"
+      },
+      "en": {
+        "presentation": "The Yucatan sailfin molly, whose males have a huge sail-like dorsal fin, has given rise to many varieties (albino, black, red), sometimes crossed with *P. latipinna*. The deformed “balloon” form should be avoided. It is listed as vulnerable in the wild.",
+        "habitat": "It lives in the coastal waters of the Yucatán, fresh to brackish, where it feeds on invertebrates, detritus and plant matter.",
+        "comportement": "Peaceful, it only lives with species that tolerate hard water: swordtails, platies (not other mollies, which hybridise), some gouramis, hardy Corydoras or Loricariidae, barbs and tetras, or in brackish water with Etroplus and gobies. An omnivore: it accepts anything, but needs some plant matter (spinach, cucumber, plant-based flakes).",
+        "repartition": "South-eastern Mexico: Yucatán Peninsula and lower Usumacinta; introduced to Colombia, Israel, Singapore and Taiwan"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "poecilia-velifera-1.jpg",
+        "auteur": "Dnoerholm",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:PoeciliaVelifera_(cropped).jpg"
+      },
+      {
+        "fichier": "poecilia-velifera-2.jpg",
+        "auteur": "Massysmith",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Poecilia_velifera.jpg"
+      },
+      {
+        "fichier": "poecilia-velifera-3.jpg",
+        "auteur": "Dnoerholm",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:PoeciliaVelifera.jpg"
+      }
+    ]
+  },
+  {
+    "id": 277,
+    "slug": "pseudomugil-signifer",
+    "nom_scientifique": "Pseudomugil signifer",
+    "nom_commun": {
+      "fr": "Œil-bleu du Pacifique",
+      "en": "Pacific blue-eye"
+    },
+    "genre": "Pseudomugil",
+    "famille": "Pseudomugilidae",
+    "classification": "Atheriniformes › Pseudomugilidae",
+    "auteur": "Kner, 1866",
+    "uicn": "LC",
+    "zone_geo": "Océanie",
+    "type_eau": "douce",
+    "regime": "carnivore et planctophage",
+    "mode_vie": "banc",
+    "comportement": "pacifique",
+    "robustesse": "robuste",
+    "courant": "doux, modéré",
+    "disponibilite": "peu courant",
+    "taille_cm": 7.0,
+    "longevite_ans": 5,
+    "litrage_mini": 70,
+    "nb_individus_mini": 8,
+    "temperature": [
+      20,
+      26
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      5.0,
+      15.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "C'est l'œil-bleu le plus répandu d'Australie, décrit des environs de Sydney. Très variable selon les populations, avec au moins 15 formes géographiques reconnues, il pourrait être scindé à l'avenir en plusieurs espèces.",
+        "habitat": "On le trouve aussi bien en mer qu'en eau douce : criques de mangrove à marée, marais salants, mais aussi ruisseaux forestiers clairs et frais, parfois rapides, et quelques eaux noires acides. La température y varie de 15 à 28 °C selon la saison et la latitude.",
+        "comportement": "La plupart des formes sont paisibles et conviennent aux bacs communautaires choisis, avec des cyprinidés, gobies, Eleotridae et petits arcs-en-ciel de taille et de caractère comparables. En banc d'au moins 8 à 10, plus si possible, il est moins nerveux. Aliments à sa taille, surtout vivants (Daphnia, Moina, nauplies d'Artemia), et aliments secs fins flottants.",
+        "repartition": "Endémique de l'est de l'Australie : de la péninsule du cap York (Queensland) au lac Merimbula (Nouvelle-Galles du Sud), et quelques îles du détroit de Torres"
+      },
+      "en": {
+        "presentation": "This is the most widespread blue-eye in Australia, described from around Sydney. Highly variable between populations, with at least 15 recognised geographic forms, it may be split into several species in the future.",
+        "habitat": "It is found in the sea as well as in fresh water: tidal mangrove creeks, salt marshes, but also clear, cool forest streams, sometimes fast-flowing, and a few acidic blackwaters. The temperature varies from 15 to 28 °C depending on the season and latitude.",
+        "comportement": "Most forms are peaceful and suit selected community tanks, with cyprinids, gobies, Eleotridae and small rainbowfish of similar size and temperament. In a shoal of at least 8 to 10, more if possible, it is less nervous. Food to match its size, mostly live (Daphnia, Moina, Artemia nauplii), and fine floating dry food.",
+        "repartition": "Endemic to eastern Australia: from Cape York Peninsula (Queensland) to Lake Merimbula (New South Wales), and a few Torres Strait islands"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "pseudomugil-signifer-1.jpg",
+        "auteur": "Jesse de Vries",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pseudomugil_signifer_333080668.jpg"
+      },
+      {
+        "fichier": "pseudomugil-signifer-2.jpg",
+        "auteur": "Jesse de Vries",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pseudomugil_signifer_238169927.jpg"
+      },
+      {
+        "fichier": "pseudomugil-signifer-3.jpg",
+        "auteur": "Julien Renoult",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pseudomugil_signifer_28436969.jpg"
+      }
+    ]
+  },
+  {
+    "id": 170,
+    "slug": "carinotetraodon-travancoricus",
+    "nom_scientifique": "Carinotetraodon travancoricus",
+    "nom_commun": {
+      "fr": "Tétraodon nain",
+      "en": "Dwarf pufferfish"
+    },
+    "genre": "Carinotetraodon",
+    "famille": "Tetraodontidae",
+    "classification": "Tetraodontiformes › Tetraodontidae",
+    "auteur": "(Hora & Nair, 1941)",
+    "uicn": "VU",
+    "zone_geo": "Asie",
+    "type_eau": "douce",
+    "regime": "carnivore",
+    "mode_vie": "petit groupe",
+    "comportement": "moyennement agressif",
+    "robustesse": "sensible",
+    "courant": "doux",
+    "disponibilite": "courant",
+    "taille_cm": 2.5,
+    "longevite_ans": 4,
+    "litrage_mini": 40,
+    "nb_individus_mini": 4,
+    "temperature": [
+      22,
+      28
+    ],
+    "ph": [
+      6.8,
+      8.0
+    ],
+    "gh": [
+      5.0,
+      25.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Probablement le plus petit des poissons-globes (moins de 2,5 cm), aussi appelé « tétraodon du Malabar ». Populaire pour sa mine et sa nage étonnante, il est souvent vendu sans les informations nécessaires à son entretien, et il est classé vulnérable.",
+        "habitat": "Strictement d'eau douce, il vit dans les eaux lentes et très végétalisées de l'intérieur du Kerala.",
+        "comportement": "Peu adapté au bac communautaire : il pince les nageoires des poissons lents et se fait distancer à table par les espèces vives. On le garde plutôt en bac spécifique, éventuellement avec des *Otocinclus*. Il lui faut de petits escargots à coquille pour user ses dents, qui poussent sans cesse, et des proies vivantes ou congelées. Très sensible à la qualité de l'eau.",
+        "repartition": "Inde : endémique du Kerala"
+      },
+      "en": {
+        "presentation": "Probably the smallest of the pufferfish (under 2.5 cm), also called the “Malabar puffer”. Popular for its face and its surprising way of swimming, it is often sold without the information needed to care for it, and it is listed as vulnerable.",
+        "habitat": "Strictly a freshwater fish, it lives in the slow, heavily vegetated waters of inland Kerala.",
+        "comportement": "Poorly suited to a community tank: it nips the fins of slow fish and is outcompeted at feeding time by lively species. It is best kept in a species tank, possibly with *Otocinclus*. It needs small shelled snails to wear down its ever-growing teeth, and live or frozen prey. Very sensitive to water quality.",
+        "repartition": "India: endemic to Kerala"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "carinotetraodon-travancoricus-1.jpg",
+        "auteur": "5snake5",
+        "licence": "CC0",
+        "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Carinotetraodon_travancoricus_Seitenansicht.jpg"
+      },
+      {
+        "fichier": "carinotetraodon-travancoricus-2.jpg",
+        "auteur": "Parazelsus",
+        "licence": "CC BY 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Carinotetraodon_travancoricus_by_Parazelsus_(cropped).jpg"
+      },
+      {
+        "fichier": "carinotetraodon-travancoricus-3.jpg",
+        "auteur": "Chunbin",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E3%82%A2%E3%83%99%E3%83%8B%E3%83%BC%E3%83%91%E3%83%95%E3%82%A1%E3%83%BC.jpg"
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "slug": "poecilia-reticulata",
+    "nom_scientifique": "Poecilia reticulata",
+    "nom_commun": {
+      "fr": "Guppy",
+      "en": "Guppy"
+    },
+    "genre": "Poecilia",
+    "famille": "Poeciliidae",
+    "classification": "Cyprinodontiformes › Poeciliidae",
+    "auteur": "Peters, 1859",
+    "uicn": "LC",
+    "zone_geo": "Amérique du Sud",
+    "type_eau": "douce",
+    "regime": "carnivore et détritivore",
+    "mode_vie": "harem",
+    "comportement": "pacifique",
+    "robustesse": "très robuste",
+    "courant": "doux",
+    "disponibilite": "très courant",
+    "taille_cm": 5.0,
+    "longevite_ans": 3,
+    "litrage_mini": 60,
+    "nb_individus_mini": 4,
+    "temperature": [
+      18,
+      28
+    ],
+    "ph": [
+      6.8,
+      8.5
+    ],
+    "gh": [
+      6.0,
+      15.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Décrit en 1859 par le zoologiste allemand Wilhelm Peters à partir de poissons du río Guaire, à Caracas, le guppy doit son nom commun à Robert Lechmere Guppy, qui envoya des spécimens de Trinité au British Museum en 1866.\n\nC'est l'un des poissons d'aquarium les plus populaires, avec d'innombrables variétés d'élevage aux nageoires démesurées. C'est aussi un modèle célèbre en biologie de l'évolution : dans les rivières de Trinité, les populations exposées à des prédateurs différents ont évolué, en quelques générations, vers des couleurs, des tailles et des stratégies de reproduction distinctes.",
+        "habitat": "Son aire d'origine couvre le Venezuela, le Guyana, le Suriname, la Guyane, Trinité-et-Tobago, la Barbade, Antigua et les Antilles néerlandaises. Il a été introduit dans une cinquantaine de pays, souvent pour lutter contre les moustiques : sans grand effet sur eux, mais avec des impacts négatifs sur les poissons locaux.\n\nIncroyablement adaptable, il vit des torrents d'altitude aux mares troubles et aux fossés, et même en eau saumâtre, mais préfère les eaux calmes riches en algues et en végétation.",
+        "comportement": "Très paisible, il convient à un aquarium communautaire calme ; il faut éviter les pinceurs de nageoires (barbus de Sumatra, tétras serpae). Les mâles poursuivent sans cesse les femelles : on conseille plusieurs femelles par mâle.\n\nOvovivipare, la femelle donne naissance à des alevins déjà formés toutes les quatre semaines environ, que les adultes mangent volontiers : une végétation dense et des plantes flottantes les protègent. Il se nourrit de zooplancton, de petits insectes et de détritus.",
+        "repartition": "Nord-est de l'Amérique du Sud et sud des Caraïbes (Venezuela, Guyanes, Trinité-et-Tobago, Barbade)"
+      },
+      "en": {
+        "presentation": "Described in 1859 by the German zoologist Wilhelm Peters from fish from the Río Guaire, in Caracas, the guppy owes its common name to Robert Lechmere Guppy, who sent specimens from Trinidad to the British Museum in 1866.\n\nIt is one of the most popular aquarium fish, with countless captive-bred varieties with outsized fins. It is also a famous model in evolutionary biology: in the rivers of Trinidad, populations exposed to different predators have evolved, within a few generations, distinct colours, sizes and breeding strategies.",
+        "habitat": "Its native range covers Venezuela, Guyana, Suriname, French Guiana, Trinidad and Tobago, Barbados, Antigua and the Netherlands Antilles. It has been introduced to some fifty countries, often to control mosquitoes: with little effect on them, but with negative impacts on local fish.\n\nIncredibly adaptable, it lives everywhere from mountain torrents to murky pools and ditches, and even in brackish water, but prefers calm water rich in algae and vegetation.",
+        "comportement": "Very peaceful, it suits a calm community aquarium; avoid fin nippers (tiger barbs, serpae tetras). Males constantly chase females: several females per male are recommended.\n\nA livebearer, the female gives birth to fully formed fry about every four weeks, which adults readily eat: dense vegetation and floating plants protect them. It feeds on zooplankton, small insects and detritus.",
+        "repartition": "North-eastern South America and the southern Caribbean (Venezuela, the Guianas, Trinidad and Tobago, Barbados)"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "poecilia-reticulata-1.jpg",
+        "auteur": "Marrabbio2",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Guppy_femmina_snake.jpg"
+      },
+      {
+        "fichier": "poecilia-reticulata-2.jpg",
+        "auteur": "Fantomeno",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:31433727_xl-scaled-2273632863.jpg"
+      },
+      {
+        "fichier": "poecilia-reticulata-3.jpg",
+        "auteur": "Marrabbio2",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Guppy_male_moscow.jpg"
+      }
+    ]
+  },
+  {
+    "id": 171,
+    "slug": "carnegiella-strigata",
+    "nom_scientifique": "Carnegiella strigata",
+    "nom_commun": {
+      "fr": "Poisson-hachette marbré",
+      "en": "Marbled hatchetfish"
+    },
+    "genre": "Carnegiella",
+    "famille": "Gasteropelecidae",
+    "classification": "Characiformes › Gasteropelecidae",
+    "auteur": "(Günther, 1864)",
+    "uicn": "LC",
+    "zone_geo": "Amérique du Sud",
+    "type_eau": "douce",
+    "regime": "carnivore",
+    "mode_vie": "banc",
+    "comportement": "pacifique",
+    "robustesse": "sensible",
+    "courant": "stagnant, doux",
+    "disponibilite": "courant",
+    "taille_cm": 3.5,
+    "longevite_ans": 4,
+    "litrage_mini": 80,
+    "nb_individus_mini": 8,
+    "temperature": [
+      20,
+      28
+    ],
+    "ph": [
+      4.0,
+      7.0
+    ],
+    "gh": [
+      1.0,
+      10.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Ce poisson-hachette marbré, au ventre en forme de quille, doit son genre à Margaret Carnegie. Très populaire, il n'est pas élevé commercialement : tous les poissons vendus sont capturés, la plupart dans le bassin du rio Negro.",
+        "habitat": "Il vit dans les eaux noires des forêts inondées (igapó) et des criques forestières, sous une végétation dense et surplombante, dans une eau acide, très douce et brunie par les feuilles mortes. Le niveau du rio Negro peut y monter de 15 mètres à la saison des pluies.",
+        "comportement": "Très paisible et timide, il vit près de la surface et ne s'attaque pas aux alevins : il accompagne bien les cichlidés nains. Grégaire, il se garde en groupe. Il chasse insectes et zooplancton en surface : petites proies vivantes ou congelées, et aliments secs flottants. Il saute : l'aquarium doit être couvert.",
+        "repartition": "Bassin de l'Amazone (Brésil, Pérou, Colombie, Bolivie), Orénoque et fleuves côtiers des Guyanes"
+      },
+      "en": {
+        "presentation": "This marbled hatchetfish, with its keel-shaped belly, owes its genus name to Margaret Carnegie. Very popular, it is not bred commercially: every fish sold is wild-caught, most of them in the Rio Negro basin.",
+        "habitat": "It lives in the black water of flooded forests (igapó) and forest creeks, under dense overhanging vegetation, in acidic, very soft water stained brown by leaf litter. The level of the Rio Negro can rise by 15 metres there in the rainy season.",
+        "comportement": "Very peaceful and shy, it lives near the surface and leaves fry alone: it is a good companion for dwarf cichlids. A schooling fish, it is kept in a group. It hunts insects and zooplankton at the surface: small live or frozen prey and floating dry food. It jumps: the aquarium must be covered.",
+        "repartition": "Amazon basin (Brazil, Peru, Colombia, Bolivia), Orinoco and coastal rivers of the Guianas"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "carnegiella-strigata-1.jpg",
+        "auteur": "SOK , Sven Kullander",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Carnegiella_strigata_lateral_view.jpg"
+      },
+      {
+        "fichier": "carnegiella-strigata-2.jpg",
+        "auteur": "Clinton & Charles Robertson from RAF Lakenheath, UK & San Marcos, TX, USA & UK",
+        "licence": "CC BY 2.0",
+        "licence_url": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gasteropelecidae_Carnegiella_strigata_(5806481295).jpg"
+      },
+      {
+        "fichier": "carnegiella-strigata-3.jpg",
+        "auteur": "Cwsbln",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Beilbauchsalmler.jpg"
+      }
+    ]
+  },
+  {
+    "id": 255,
+    "slug": "oryzias-latipes",
+    "nom_scientifique": "Oryzias latipes",
+    "nom_commun": {
+      "fr": "Médaka",
+      "en": "Japanese rice fish"
+    },
+    "genre": "Oryzias",
+    "famille": "Adrianichthyidae",
+    "classification": "Beloniformes › Adrianichthyidae",
+    "auteur": "(Temminck & Schlegel, 1846)",
+    "uicn": "LC",
+    "zone_geo": "Asie",
+    "type_eau": "douce",
+    "regime": "carnivore",
+    "mode_vie": "petit groupe",
+    "comportement": "pacifique",
+    "robustesse": "très robuste",
+    "courant": "stagnant, doux",
+    "disponibilite": "courant",
+    "taille_cm": 3.5,
+    "longevite_ans": 4,
+    "litrage_mini": 50,
+    "nb_individus_mini": 6,
+    "temperature": [
+      16,
+      22
+    ],
+    "ph": [
+      6.5,
+      8.5
+    ],
+    "gh": [
+      5.0,
+      25.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Le médaka, ou « poisson du riz » (*Oryzias* vient du grec *oryza*, « riz »), est un organisme modèle de la biologie depuis plus d'un siècle, et le premier vertébré à s'être accouplé dans l'espace, au milieu des années 1990. Il existe de nombreuses formes d'ornement, notamment au Japon.",
+        "habitat": "Plutôt côtier, il est très adaptable : mangroves saumâtres soumises aux marées, ruisseaux forestiers acides, rizières, canaux agricoles, mares et bras morts, et même des cuvettes de marée sur certaines côtes du Japon et de Corée. Il supporte une large gamme de salinité et de températures.",
+        "comportement": "Paisible, mais ses besoins (eau fraîche, parfois saumâtre) limitent ses compagnons : petits poissons aux conditions comparables (Dermogenys, Pseudomugil, Brachygobius) ou escargots Neritina ; pour la reproduction, mieux vaut le garder seul. Micro-prédateur : aliments secs fins et chaque jour de petites proies vivantes ou congelées. Il vit aussi en bassin extérieur.",
+        "repartition": "Asie de l'Est : Japon (des Ryukyu à Honshu), Corée, Chine orientale (avec Hainan et Hong Kong), Taïwan, Viêt Nam et Laos"
+      },
+      "en": {
+        "presentation": "The medaka, or “rice fish” (*Oryzias* comes from the Greek *oryza*, “rice”), has been a model organism in biology for more than a century, and was the first vertebrate to mate in space, in the mid-1990s. There are many ornamental forms, especially in Japan.",
+        "habitat": "Mostly coastal, it is very adaptable: tidal brackish mangroves, acidic forest streams, rice paddies, farm canals, pools and oxbows, and even tide pools on some coasts of Japan and Korea. It tolerates a wide range of salinity and temperature.",
+        "comportement": "Peaceful, but its needs (cool, sometimes brackish water) limit its companions: small fish with similar requirements (Dermogenys, Pseudomugil, Brachygobius) or Neritina snails; for breeding it is best kept alone. A micropredator: fine dry food and small live or frozen prey every day. It also lives in outdoor ponds.",
+        "repartition": "East Asia: Japan (from the Ryukyus to Honshu), Korea, eastern China (with Hainan and Hong Kong), Taiwan, Vietnam and Laos"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "oryzias-latipes-1.jpg",
+        "auteur": "Seotaro",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Oryzias_latipes(Hamamatsu,Shizuoka,Japan,2007)-1.jpg"
+      },
+      {
+        "fichier": "oryzias-latipes-2.jpg",
+        "auteur": "Seotaro",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Oryzias_latipes.jpg"
+      },
+      {
+        "fichier": "oryzias-latipes-3.jpg",
+        "auteur": "Seotaro",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Oryzias_latipes(Hamamatsu,Shizuoka,Japan,2007)-2.jpg"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "slug": "betta-splendens",
+    "nom_scientifique": "Betta splendens",
+    "nom_commun": {
+      "fr": "Combattant",
+      "en": "Siamese fighting fish"
+    },
+    "genre": "Betta",
+    "famille": "Osphronemidae",
+    "classification": "Anabantiformes › Osphronemidae",
+    "auteur": "Regan, 1910",
+    "uicn": "VU",
+    "zone_geo": "Asie",
+    "type_eau": "douce",
+    "regime": "carnivore",
+    "mode_vie": "solitaire",
+    "comportement": "agressif",
+    "robustesse": "robuste",
+    "courant": "doux",
+    "disponibilite": "très courant",
+    "taille_cm": 5.0,
+    "longevite_ans": 5,
+    "litrage_mini": 20,
+    "nb_individus_mini": 1,
+    "temperature": [
+      24,
+      28
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      5.0,
+      20.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Décrit en 1910 par Charles Tate Regan, du British Museum, le combattant doit son nom à une tradition thaïlandaise : des mâles sont sélectionnés pour s'affronter lors de combats sur lesquels on parie. *Betta* vient de *ikan betah*, nom malais de ces poissons, et *splendens* signifie « éclatant ».\n\nLa forme sauvage, aux nageoires courtes, est rare en aquariophilie ; il existe d'innombrables lignées d'élevage, aux couleurs et aux nageoires extrêmes, parfois hybridées avec des espèces voisines. Il est classé « vulnérable » par l'UICN : la destruction de son habitat et le relâchement de formes d'élevage menacent les populations sauvages.",
+        "habitat": "Selon Seriously Fish, il vit naturellement dans le centre de la Thaïlande, du Chiang Rai jusqu'aux provinces de Surat Thani et Phang Nga ; les signalements du bassin du Mékong concerneraient d'autres espèces ou des populations introduites. Il s'est implanté à Singapour, en Malaisie, en Indonésie, au Brésil, en Colombie et en République dominicaine.\n\nIl fréquente les eaux stagnantes ou lentes : rizières, marais, fossés, mares, souvent ombragés par la végétation et pauvres en oxygène. Il respire l'air en surface grâce à un organe accessoire, le labyrinthe.",
+        "comportement": "Les mâles sont extrêmement agressifs entre eux et attaquent tout poisson aux longues nageoires qu'ils prennent pour un rival : un seul mâle par bac, en évitant les compagnons à nageoires voilées. Les femelles se maintiennent à part, hors reproduction.\n\nIl se nourrit de zooplancton et de larves d'insectes, moustiques notamment. Le mâle construit un nid de bulles en surface, y place les œufs après la ponte et les surveille ; la femelle doit disposer de nombreuses cachettes. Un couvercle bien ajusté garde l'air chaud et humide au-dessus de l'eau, ce dont il a besoin pour respirer.",
+        "repartition": "Centre de la Thaïlande, du Chiang Rai à l'isthme de Kra (bassin du Chao Phraya)"
+      },
+      "en": {
+        "presentation": "Described in 1910 by Charles Tate Regan of the British Museum, the fighting fish owes its name to a Thai tradition: males are bred to face each other in fights that are bet on. *Betta* comes from *ikan betah*, the Malay name of these fish, and *splendens* means “brilliant”.\n\nThe short-finned wild form is rare in the hobby; there are countless aquarium lines with extreme colours and fins, sometimes hybridised with related species. It is listed as vulnerable by the IUCN: habitat destruction and the release of aquarium forms threaten wild populations.",
+        "habitat": "According to Seriously Fish, it naturally lives in central Thailand, from Chiang Rai to the provinces of Surat Thani and Phang Nga; records from the Mekong basin probably concern other species or introduced populations. It has become established in Singapore, Malaysia, Indonesia, Brazil, Colombia and the Dominican Republic.\n\nIt frequents still or slow water: rice fields, marshes, ditches and ponds, often shaded by vegetation and poor in oxygen. It breathes air at the surface through an accessory organ, the labyrinth.",
+        "comportement": "Males are extremely aggressive towards each other and attack any long-finned fish they take for a rival: one male per tank, avoiding veil-finned companions. Females are kept apart outside breeding.\n\nIt feeds on zooplankton and insect larvae, mosquitoes in particular. The male builds a bubble nest at the surface, places the eggs in it after spawning and watches over them; the female must have plenty of hiding places. A tight-fitting lid keeps warm, humid air above the water, which it needs to breathe.",
+        "repartition": "Central Thailand, from Chiang Rai to the Isthmus of Kra (Chao Phraya basin)"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "betta-splendens-1.jpg",
+        "auteur": "Henryk Niestrój",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bojownik_syjamski.jpg"
+      },
+      {
+        "fichier": "betta-splendens-2.jpg",
+        "auteur": "Daniella Vereeken",
+        "licence": "CC BY 2.0",
+        "licence_url": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:DVJ_Betta_splendens_003.jpg"
+      },
+      {
+        "fichier": "betta-splendens-3.jpg",
+        "auteur": "Denise Chan",
+        "licence": "CC BY-SA 2.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Betta-splendens-male.jpg"
+      }
+    ]
+  },
+  {
+    "id": 126,
+    "slug": "pseudepiplatys-annulatus",
+    "nom_scientifique": "Pseudepiplatys annulatus",
+    "nom_commun": {
+      "fr": "Killi clown",
+      "en": "Clown killifish"
+    },
+    "genre": "Epiplatys",
+    "famille": "Nothobranchiidae",
+    "classification": "Cyprinodontiformes › Nothobranchiidae",
+    "auteur": "(Boulenger, 1915)",
+    "uicn": "LC",
+    "zone_geo": "Afrique",
+    "type_eau": "douce",
+    "regime": "carnivore",
+    "mode_vie": "petit groupe",
+    "comportement": "pacifique",
+    "robustesse": "tolérant",
+    "courant": "stagnant, doux",
+    "disponibilite": "courant",
+    "taille_cm": 4.0,
+    "longevite_ans": 5,
+    "litrage_mini": 20,
+    "nb_individus_mini": 3,
+    "temperature": [
+      20,
+      27
+    ],
+    "ph": [
+      5.0,
+      6.8
+    ],
+    "gh": [
+      1.0,
+      3.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Décrit en 1915 par George Albert Boulenger, le killi clown (ou « killi fusée ») est un petit killi de surface d'environ 4 cm, barré de quatre larges bandes sombres alternant avec du jaune, d'où son nom *annulatus* (« annelé »). Les mâles ont une queue en éventail aux rayons rouges et bleus.\n\nIl a été placé dans son propre genre, *Pseudepiplatys*, aujourd'hui abandonné : FishBase le range dans *Epiplatys*, sous le nom *Epiplatys annulatus*. Ce n'est pas un killi annuel.",
+        "habitat": "Il est largement réparti dans les basses terres côtières du sud de la Guinée, de la Sierra Leone et du nord-ouest du Libéria, autour de Monrovia. Les éleveurs indiquent la localité d'origine (Kasewe, Monrovia, Fallaba…) pour éviter de mélanger les populations.\n\nIl vit dans les marais, ruisseaux lents et petites rivières de savane et de forêt tropicale, parmi la végétation des berges. L'eau est chaude, douce et acide, parfois légèrement saumâtre.",
+        "comportement": "Paisible, il est trop petit et trop exigeant pour un aquarium communautaire classique : on l'associe à de petits tétras africains ou à d'autres espèces minuscules et calmes. Assez grégaire, il se montre moins timide en groupe de 8 à 10.\n\nIl chasse en surface de petits insectes et du zooplancton. Il se reproduit assez facilement : les œufs sont déposés dans les plantes fines ou les racines flottantes, et des alevins apparaissent parfois spontanément dans un bac bien établi.",
+        "repartition": "Plaines côtières du sud de la Guinée, de la Sierra Leone et du nord-ouest du Libéria"
+      },
+      "en": {
+        "presentation": "Described in 1915 by George Albert Boulenger, the clown killifish (or “rocket killifish”) is a small surface killifish of about 4 cm, barred with four broad dark bands alternating with yellow, hence its name *annulatus* (“ringed”). Males have a fan-shaped tail with red and blue rays.\n\nIt was placed in its own genus, *Pseudepiplatys*, now abandoned: FishBase puts it in *Epiplatys*, as *Epiplatys annulatus*. It is not an annual killifish.",
+        "habitat": "It is widely distributed in the coastal lowlands of southern Guinea, Sierra Leone and north-western Liberia, around Monrovia. Breeders give the locality of origin (Kasewe, Monrovia, Fallaba…) to avoid mixing populations.\n\nIt lives in marshes, slow streams and small rivers in savannah and rainforest, among bank vegetation. The water is warm, soft and acidic, sometimes slightly brackish.",
+        "comportement": "Peaceful, it is too small and too demanding for a classic community aquarium: keep it with small African tetras or other tiny, calm species. Fairly gregarious, it is less shy in a group of 8 to 10.\n\nIt hunts small insects and zooplankton at the surface. It breeds fairly easily: the eggs are laid among fine-leaved plants or floating roots, and fry sometimes appear spontaneously in a well-established tank.",
+        "repartition": "Coastal plains of southern Guinea, Sierra Leone and north-western Liberia"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "pseudepiplatys-annulatus-1.jpg",
+        "auteur": "Dornenwolf",
+        "licence": "CC BY 2.0",
+        "licence_url": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ringelhechtling_-Epiplatys_annulatus.jpg"
+      },
+      {
+        "fichier": "pseudepiplatys-annulatus-2.jpg",
+        "auteur": "Oscar le poisson",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Epiplaty_annulatus_-_Panchax_%C3%A0_bandes.jpg"
+      },
+      {
+        "fichier": "pseudepiplatys-annulatus-3.jpg",
+        "auteur": "Andrew Bogott",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Epiplatys_annulatus.JPG"
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "slug": "corydoras-panda",
+    "nom_scientifique": "Corydoras panda",
+    "nom_commun": {
+      "fr": "Corydoras panda",
+      "en": "Panda corydoras"
+    },
+    "genre": "Corydoras",
+    "famille": "Callichthyidae",
+    "classification": "Siluriformes › Callichthyidae",
+    "auteur": "(Nijssen & Isbrücker, 1971)",
+    "uicn": "NT",
+    "zone_geo": "Amérique du Sud",
+    "type_eau": "douce",
+    "regime": "carnivore et détritivore",
+    "mode_vie": "banc",
+    "comportement": "pacifique",
+    "robustesse": "tolérant",
+    "courant": "doux",
+    "disponibilite": "courant",
+    "taille_cm": 6.0,
+    "longevite_ans": 5,
+    "litrage_mini": 80,
+    "nb_individus_mini": 8,
+    "temperature": [
+      20,
+      25
+    ],
+    "ph": [
+      6.0,
+      7.5
+    ],
+    "gh": [
+      2.0,
+      12.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Décrit en 1971 par Han Nijssen et Isaäc Isbrücker, le corydoras panda doit son nom à ses taches noires sur l'œil, la nageoire dorsale et la base de la queue, sur un corps blanc rosé, qui rappellent le panda géant.\n\nL'UICN le classe « quasi menacé ». FishBase le range désormais dans le genre *Hoplisoma*. Les poissons du commerce proviennent presque tous d'élevages d'Europe de l'Est et d'Asie, plus robustes que les sauvages.",
+        "habitat": "Il est originaire du haut bassin amazonien au Pérou. Il vit dans des ruisseaux et affluents d'eau claire ou d'eau noire, souvent sur fond de sable.\n\nCertains de ces cours d'eau reçoivent, à certaines périodes, l'eau de fonte des neiges andines : le courant se renforce et la température peut descendre vers 19 °C. Il apprécie donc une eau plutôt fraîche pour un poisson tropical (20 à 25 °C).",
+        "comportement": "Très paisible, il convient à de nombreux aquariums communautaires, avec de petits tétras, cyprinidés, anabantoïdes et cichlidés nains, en évitant les poissons grands ou agressifs. Il est bien plus confiant et actif en groupe d'au moins 6 individus.\n\nOmnivore, il se nourrit de pastilles coulantes et de proies vivantes ou congelées. Il se reproduit comme les autres corydoras, dans un bac à fond de sable avec de la mousse de Java. Vues de dessus, les femelles ont le ventre plus rond.",
+        "repartition": "Haut Amazone péruvien (bassin de l'Ucayali)"
+      },
+      "en": {
+        "presentation": "Described in 1971 by Han Nijssen and Isaäc Isbrücker, the panda corydoras owes its name to the black patches over its eye, on its dorsal fin and at the base of its tail, on a pinkish-white body, which recall the giant panda.\n\nThe IUCN lists it as near threatened. FishBase now places it in the genus *Hoplisoma*. Almost all fish in the trade come from farms in Eastern Europe and Asia, and are hardier than wild ones.",
+        "habitat": "It is native to the upper Amazon basin in Peru. It lives in clear-water or blackwater streams and tributaries, often over sand.\n\nSome of these streams receive Andean snowmelt at certain times: the current strengthens and the temperature can drop to around 19 °C. It therefore likes rather cool water for a tropical fish (20 to 25 °C).",
+        "comportement": "Very peaceful, it suits many community aquariums, with small tetras, cyprinids, anabantoids and dwarf cichlids, avoiding large or aggressive fish. It is much more confident and active in a group of at least 6.\n\nAn omnivore, it feeds on sinking pellets and live or frozen prey. It breeds like other corydoras, in a sand-bottomed tank with Java moss. Seen from above, females have a rounder belly.",
+        "repartition": "Upper Peruvian Amazon (Ucayali basin)"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "corydoras-panda-1.jpg",
+        "auteur": "PRODornenwolf",
+        "licence": "CC BY 2.0",
+        "licence_url": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Corydoras_panda_Dornenwolf.jpg"
+      },
+      {
+        "fichier": "corydoras-panda-2.jpg",
+        "auteur": "Giniro",
+        "licence": "CC BY 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Corydoras_panda.JPG"
+      },
+      {
+        "fichier": "corydoras-panda-3.jpg",
+        "auteur": "Chronotopian",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Panda_Corydoras.jpg"
+      }
+    ]
+  },
+  {
+    "id": 288,
+    "slug": "sewellia-lineolata",
+    "nom_scientifique": "Sewellia lineolata",
+    "nom_commun": {
+      "fr": "Loche-ventouse rayée",
+      "en": "Gold ring butterfly sucker"
+    },
+    "genre": "Sewellia",
+    "famille": "Gastromyzontidae",
+    "classification": "Cypriniformes › Gastromyzontidae",
+    "auteur": "(Valenciennes, 1846)",
+    "uicn": "VU",
+    "zone_geo": "Asie",
+    "type_eau": "douce",
+    "regime": "herbivore, alguivore",
+    "mode_vie": "petit groupe",
+    "comportement": "pacifique",
+    "robustesse": "sensible",
+    "courant": "modéré, fort",
+    "disponibilite": "peu courant",
+    "taille_cm": 6.5,
+    "longevite_ans": 5,
+    "litrage_mini": 80,
+    "nb_individus_mini": 4,
+    "temperature": [
+      20,
+      24
+    ],
+    "ph": [
+      6.0,
+      7.5
+    ],
+    "gh": [
+      1.0,
+      10.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Cette loche-ventouse réticulée, collée aux pierres comme un petit disque, a été signalée par Diard plus de 150 ans avant sa redécouverte au début des années 1990. Arrivée dans le commerce au milieu des années 2000, elle est vite devenue populaire grâce à ses motifs et à sa reproduction facile. Elle est classée vulnérable.",
+        "habitat": "Elle vit dans les têtes de bassin et affluents rapides, peu profonds et très oxygénés, faits de radiers et de courants coupés de fosses ou de cascades, sur roche, sable, gravier et blocs, sans plantes aquatiques. L'eau claire et le soleil y font pousser un riche biofilm.",
+        "comportement": "La plus dominante des loches-ventouses, sans être agressive envers les poissons différents. On l'associe à de petits cyprinidés de pleine eau (Tanichthys, Danio, Devario, Rasbora), à des gobies de torrent (Rhinogobius, Stiphodon) ou à des poissons-chats rhéophiles. Il lui faut un fort courant, beaucoup d'oxygène et une eau fraîche. Elle broute les algues : aliments à base d'algues et petites proies.",
+        "repartition": "Centre du Viêt Nam (bassins de la Huong, de la Thu Bon, de la Tra Khuc et de l'An Lao) ; signalée dans le bassin du Mékong"
+      },
+      "en": {
+        "presentation": "This reticulated hillstream loach, stuck to stones like a little disc, was recorded by Diard more than 150 years before it was rediscovered in the early 1990s. Arriving in the trade in the mid-2000s, it soon became popular thanks to its patterns and easy breeding. It is listed as vulnerable.",
+        "habitat": "It lives in headwaters and fast, shallow, highly oxygenated tributaries, made up of riffles and runs broken by pools or waterfalls, over rock, sand, gravel and boulders, without aquatic plants. The clear water and sunshine let a rich biofilm grow there.",
+        "comportement": "The most dominant of the hillstream loaches, without being aggressive towards different fish. Keep it with small midwater cyprinids (Tanichthys, Danio, Devario, Rasbora), hillstream gobies (Rhinogobius, Stiphodon) or rheophilic catfish. It needs a strong current, plenty of oxygen and cool water. It grazes algae: algae-based food and small prey.",
+        "repartition": "Central Vietnam (Huong, Thu Bon, Tra Khuc and An Lao basins); reported from the Mekong basin"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "sewellia-lineolata-1.jpg",
+        "auteur": "Spiketooth",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hillstream_Loach.JPG"
+      },
+      {
+        "fichier": "sewellia-lineolata-2.jpg",
+        "auteur": "Mistumitsu",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E3%82%BB%E3%82%A6%E3%82%A7%E3%83%AB%E3%83%AA%E3%82%A2.jpg"
+      },
+      {
+        "fichier": "sewellia-lineolata-3.jpg",
+        "auteur": "5snake5",
+        "licence": "CC0",
+        "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Sewellia_lineolata_-_Pracht-Flossensauger.jpg"
+      }
+    ]
+  },
+  {
+    "id": 229,
+    "slug": "labidochromis-caeruleus",
+    "nom_scientifique": "Labidochromis caeruleus",
+    "nom_commun": {
+      "fr": "Labidochromis jaune",
+      "en": "Electric yellow cichlid"
+    },
+    "genre": "Labidochromis",
+    "famille": "Cichlidae africain",
+    "classification": "Cichliformes › Cichlidae",
+    "auteur": "Fryer, 1956",
+    "uicn": "LC",
+    "zone_geo": "Afrique",
+    "type_eau": "douce",
+    "regime": "omnivore",
+    "mode_vie": "harem",
+    "comportement": "peu agressif",
+    "robustesse": "robuste",
+    "courant": "doux",
+    "disponibilite": "très courant",
+    "taille_cm": 10.0,
+    "longevite_ans": 8,
+    "litrage_mini": 190,
+    "nb_individus_mini": 4,
+    "temperature": [
+      24,
+      28
+    ],
+    "ph": [
+      7.7,
+      8.6
+    ],
+    "gh": [
+      10.0,
+      25.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "L'un des cichlidés des lacs africains les plus populaires, grâce à sa couleur éclatante et à son caractère plutôt calme pour un mbuna. La forme jaune vif si répandue en aquarium est en fait l'une des plus rares dans la nature, où la forme bleu et blanc domine.",
+        "habitat": "Il fréquente deux milieux différents du lac : les zones rocheuses et les herbiers denses de *Vallisneria*.",
+        "comportement": "Relativement paisible, il convient à de nombreux bacs d'eau dure : en biotope du Malawi avec des haplochromines paisibles, ou avec des arcs-en-ciel et certains cyprinidés d'eau dure. Il peut vivre en groupe mais devient territorial à la reproduction ; les mâles poursuivent les femelles avec vigueur, d'où plusieurs femelles par mâle. Végétaux en grande partie, complétés de proies vivantes ou congelées.",
+        "repartition": "Endémique du nord-ouest du lac Malawi ; la forme jaune « electric yellow » n'est connue qu'entre Charo et Lion's Cove"
+      },
+      "en": {
+        "presentation": "One of the most popular African lake cichlids, thanks to its brilliant colour and its fairly calm temperament for a mbuna. The bright yellow form so widespread in aquariums is actually one of the rarest in the wild, where the blue-and-white form dominates.",
+        "habitat": "It frequents two different habitats in the lake: rocky areas and dense beds of *Vallisneria*.",
+        "comportement": "Relatively peaceful, it suits many hard-water tanks: in a Malawi biotope with peaceful haplochromines, or with rainbowfish and some hard-water cyprinids. It can live in a group but becomes territorial when breeding; males chase females vigorously, hence several females per male. Mostly plant matter, supplemented with live or frozen prey.",
+        "repartition": "Endemic to north-western Lake Malawi; the yellow “electric yellow” form is known only between Charo and Lion's Cove"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "labidochromis-caeruleus-1.jpg",
+        "auteur": "Chmee2",
+        "licence": "CC BY 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Labidochromis_caeruleus_in_Botanic_garden_in_Teplice.JPG"
+      },
+      {
+        "fichier": "labidochromis-caeruleus-2.jpg",
+        "auteur": "BRKOSLAV SEVERNÍ",
+        "licence": "CC0",
+        "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Female_Labidochromis_caeruleus_light.jpg"
+      },
+      {
+        "fichier": "labidochromis-caeruleus-3.jpg",
+        "auteur": "Andrey Butko",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023-08-20._%D0%90%D0%BD%D0%B0%D0%BF%D0%B0_DSC_5508.jpg"
+      }
+    ]
+  },
+  {
+    "id": 245,
+    "slug": "nannacara-anomala",
+    "nom_scientifique": "Nannacara anomala",
+    "nom_commun": {
+      "fr": "Nannacara",
+      "en": "Goldeneye dwarf cichlid"
+    },
+    "genre": "Nannacara",
+    "famille": "Cichlidae américain",
+    "classification": "Cichliformes › Cichlidae",
+    "auteur": "Regan, 1905",
+    "uicn": "LC",
+    "zone_geo": "Amérique du Sud",
+    "type_eau": "douce",
+    "regime": "carnivore",
+    "mode_vie": "couple",
+    "comportement": "peu agressif",
+    "robustesse": "robuste",
+    "courant": "stagnant, doux",
+    "disponibilite": "peu courant",
+    "taille_cm": 7.5,
+    "longevite_ans": 5,
+    "litrage_mini": 60,
+    "nb_individus_mini": 2,
+    "temperature": [
+      22,
+      27
+    ],
+    "ph": [
+      5.0,
+      7.5
+    ],
+    "gh": [
+      5.0,
+      19.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Ce cichlidé nain, beau, robuste et bon marché, est un excellent premier cichlidé pour apprendre la reproduction. Les mâles sont plus grands et plus colorés, avec des nageoires impaires plus allongées. Comme chez certains Apistogramma, la mère communique avec ses alevins par une gestuelle et des changements de couleur. Les poissons du commerce viennent d'élevages.",
+        "habitat": "Il vit souvent dans les savanes inondées des basses terres côtières.",
+        "comportement": "Très paisible, il cohabite avec la plupart des poissons calmes, mais la femelle devient très agressive quand elle protège ses alevins, ce qui peut poser problème en bac communautaire. Un mâle pour plusieurs femelles. Micro-prédateur de vers, d'insectes et de crustacés : granulés pour cichlidés, végétaux et proies vivantes ou congelées.",
+        "repartition": "Plaine côtière du Guyana (Rio Aruka) au bas Marowijne (Suriname)"
+      },
+      "en": {
+        "presentation": "This dwarf cichlid, beautiful, hardy and cheap, is an excellent first cichlid for learning about breeding. Males are larger and more colourful, with longer unpaired fins. As in some Apistogramma, the mother communicates with her fry through body movements and colour changes. Fish in the trade come from farms.",
+        "habitat": "It often lives in the flooded savannahs of the coastal lowlands.",
+        "comportement": "Very peaceful, it lives with most calm fish, but the female becomes very aggressive when guarding her fry, which can be a problem in a community tank. One male to several females. A micropredator of worms, insects and crustaceans: cichlid pellets, plant matter and live or frozen prey.",
+        "repartition": "Coastal plain from Guyana (Rio Aruka) to the lower Marowijne (Suriname)"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "nannacara-anomala-1.jpg",
+        "auteur": "Soulkeeper",
+        "licence": "Public domain",
+        "licence_url": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Nannacara_anomala_juvenile1.jpg"
+      },
+      {
+        "fichier": "nannacara-anomala-2.jpg",
+        "auteur": "Borkowski.robert",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nannacara_anomala_male1.jpg"
+      },
+      {
+        "fichier": "nannacara-anomala-3.jpg",
+        "auteur": "Borkowski.robert",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nannacara_anomala06.jpg"
+      }
+    ]
+  },
+  {
+    "id": 206,
+    "slug": "gnathonemus-petersii",
+    "nom_scientifique": "Gnathonemus petersii",
+    "nom_commun": {
+      "fr": "Poisson-éléphant",
+      "en": "Elephantnose fish"
+    },
+    "genre": "Gnathonemus",
+    "famille": "Mormyridae",
+    "classification": "Osteoglossiformes › Mormyridae",
+    "auteur": "(Günther, 1862)",
+    "uicn": "LC",
+    "zone_geo": "Afrique",
+    "type_eau": "douce",
+    "regime": "carnivore",
+    "mode_vie": "solitaire",
+    "comportement": "territorial",
+    "robustesse": "sensible",
+    "courant": "doux",
+    "disponibilite": "courant",
+    "taille_cm": 22.5,
+    "longevite_ans": 12,
+    "litrage_mini": 300,
+    "nb_individus_mini": 1,
+    "temperature": [
+      23,
+      28
+    ],
+    "ph": [
+      6.0,
+      7.5
+    ],
+    "gh": [
+      5.0,
+      15.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Le poisson-éléphant, le plus courant des Mormyridae en aquariophilie, fouille le sol avec sa « trompe », un prolongement de la mâchoire inférieure. Il émet de faibles décharges électriques qui l'aident à trouver ses proies et à communiquer avec ses congénères.",
+        "habitat": "Il vit près du fond des zones calmes et très végétalisées des rivières, sur des fonds sombres et vaseux. Il chasse surtout la nuit, des vers et des insectes.",
+        "comportement": "Calme mais territorial et agressif envers ses semblables et les autres Mormyridae, il est paisible avec les autres espèces. On l'associe à des poissons africains calmes (poissons-papillons, tétras du Congo, Synodontis, Ctenopoma). Il lui faut un sol fin et doux, une lumière tamisée et beaucoup de cachettes, sinon il dépérit. Il raffole des vers.",
+        "repartition": "Afrique : des bassins du Niger au bassin du Congo"
+      },
+      "en": {
+        "presentation": "The elephantnose fish, the most common of the Mormyridae in the hobby, probes the substrate with its “trunk”, an extension of the lower jaw. It emits weak electric discharges that help it find prey and communicate with others of its kind.",
+        "habitat": "It lives near the bottom in calm, heavily vegetated stretches of rivers, over dark, muddy bottoms. It hunts mainly at night, for worms and insects.",
+        "comportement": "Calm but territorial and aggressive towards its own kind and other Mormyridae, it is peaceful with other species. Keep it with calm African fish (butterflyfish, Congo tetras, Synodontis, Ctenopoma). It needs a fine, soft substrate, dim light and plenty of hiding places, otherwise it wastes away. It loves worms.",
+        "repartition": "Africa: from the Niger basins to the Congo basin"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "gnathonemus-petersii-1.jpg",
+        "auteur": "This file is lacking author information.",
+        "licence": "CC BY-SA 2.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Elefantenr%C3%BCsselfisch_(Gnathonemus_petersii).jpg"
+      },
+      {
+        "fichier": "gnathonemus-petersii-2.jpg",
+        "auteur": "Daiju Azuma",
+        "licence": "CC BY-SA 2.5",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Gnathonemus_petersii_by_OpenCage.jpg"
+      },
+      {
+        "fichier": "gnathonemus-petersii-3.jpg",
+        "auteur": "Bjoertvedt",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gnathonemus_petersii_IMG_3616_africa.JPG"
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "slug": "kryptopterus-vitreolus",
+    "nom_scientifique": "Kryptopterus vitreolus",
+    "nom_commun": {
+      "fr": "Silure de verre",
+      "en": "Ghost catfish"
+    },
+    "genre": "Kryptopterus",
+    "famille": "Siluridae",
+    "classification": "Siluriformes › Siluridae",
+    "auteur": "Ng & Kottelat, 2013",
+    "uicn": "LC",
+    "zone_geo": "Asie",
+    "type_eau": "douce",
+    "regime": "carnivore et omnivore",
+    "mode_vie": "banc",
+    "comportement": "pacifique",
+    "robustesse": "fragile",
+    "courant": "fort",
+    "disponibilite": "courant",
+    "taille_cm": 8.0,
+    "longevite_ans": 8,
+    "litrage_mini": 160,
+    "nb_individus_mini": 10,
+    "temperature": [
+      24,
+      28
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      6.0,
+      10.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Le silure de verre des aquariums n'a été décrit qu'en 2013, par Ng Heok Hee et Maurice Kottelat, sous le nom *Kryptopterus vitreolus* (« petit poisson de verre »). Auparavant, il était vendu sous les noms de *K. bicirrhis* ou *K. minor*, deux espèces différentes. Petite anecdote : l'article original omettait la mention « espèce nouvelle », ce qui a obligé les auteurs à publier une courte note pour rendre le nom valide.\n\nSon corps presque totalement transparent laisse voir son squelette ; ses deux longs barbillons lui servent à percevoir son environnement. Il mesure environ 6,5 cm sans la queue.",
+        "habitat": "Il n'est connu que des fleuves côtiers de la Thaïlande péninsulaire se jetant dans le golfe de Thaïlande au sud de l'isthme de Kra, et de quelques rivières des monts des Cardamomes, dans le sud-est du pays ; la localité type se trouve dans la province de Trat.\n\nIl préfère les eaux lentes ou stagnantes, brunes et troubles ou noires et acides. Très collecté pour l'aquariophilie et jamais élevé commercialement, il fait l'objet d'une vigilance sur l'état de ses populations sauvages.",
+        "comportement": "Très grégaire, il forme des bancs serrés et dépérit s'il est isolé : un groupe d'au moins 6 individus est un minimum. Il se tient immobile en pleine eau, légèrement incliné, face au courant.\n\nPaisible mais timide, il supporte mal les compagnons gros ou turbulents ; il peut manger œufs et alevins. Prédateur de petits invertébrés et de zooplancton, il apprécie des proies vivantes ou congelées fines. Sa reproduction n'est pas documentée.",
+        "repartition": "Fleuves côtiers de la Thaïlande péninsulaire et du sud-est de la Thaïlande (monts des Cardamomes)"
+      },
+      "en": {
+        "presentation": "The aquarium glass catfish was only described in 2013, by Ng Heok Hee and Maurice Kottelat, as *Kryptopterus vitreolus* (“little glass fish”). Before that it was sold as *K. bicirrhis* or *K. minor*, two different species. A small anecdote: the original paper left out the words “new species”, which forced the authors to publish a short note to make the name valid.\n\nIts almost completely transparent body reveals its skeleton; its two long barbels help it sense its surroundings. It measures about 6.5 cm without the tail.",
+        "habitat": "It is known only from the coastal rivers of peninsular Thailand flowing into the Gulf of Thailand south of the Isthmus of Kra, and from a few rivers in the Cardamom Mountains, in the south-east of the country; the type locality is in Trat province.\n\nIt prefers slow or still water, brown and turbid or black and acidic. Heavily collected for the hobby and never bred commercially, it is being watched for the state of its wild populations.",
+        "comportement": "Very gregarious, it forms tight shoals and wastes away if kept alone: a group of at least 6 is a minimum. It hovers motionless in open water, slightly tilted, facing the current.\n\nPeaceful but shy, it copes poorly with large or boisterous companions; it may eat eggs and fry. A predator of small invertebrates and zooplankton, it appreciates fine live or frozen prey. Its breeding is not documented.",
+        "repartition": "Coastal rivers of peninsular Thailand and south-eastern Thailand (Cardamom Mountains)"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "kryptopterus-vitreolus-1.jpg",
+        "auteur": "Martin Fisch",
+        "licence": "CC BY-SA 2.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Glaswelse.jpg"
+      },
+      {
+        "fichier": "kryptopterus-vitreolus-2.jpg",
+        "auteur": "Tylwyth Eldar",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Aquarium_de_la_Porte_Dor%C3%A9e_-_Kryptopterus_vitreolus_01.jpg"
+      },
+      {
+        "fichier": "kryptopterus-vitreolus-3.jpg",
+        "auteur": "-serwacy01-",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kryptopterus_vitreolus.jpg"
+      }
+    ]
+  },
+  {
+    "id": 121,
+    "slug": "metynnis-luna",
+    "nom_scientifique": "Metynnis luna",
+    "nom_commun": {
+      "fr": "Silver dollar",
+      "en": "Red-spot silver dollar"
+    },
+    "genre": "Metynnis",
+    "famille": "Serrasalmidae",
+    "classification": "Characiformes › Serrasalmidae",
+    "auteur": "Cope, 1878",
+    "uicn": "LC",
+    "zone_geo": "Amérique du Sud",
+    "type_eau": "douce",
+    "regime": "herbivore",
+    "mode_vie": "petit groupe",
+    "comportement": "pacifique",
+    "robustesse": "tolérant",
+    "courant": "stagnant, doux, modéré",
+    "disponibilite": "occasionnel",
+    "taille_cm": 10.0,
+    "longevite_ans": 10,
+    "litrage_mini": 400,
+    "nb_individus_mini": 5,
+    "temperature": [
+      23,
+      27
+    ],
+    "ph": [
+      6.0,
+      7.0
+    ],
+    "gh": [
+      3.0,
+      8.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Décrit en 1878 par Edward Drinker Cope, *Metynnis luna* est l'un des poissons vendus sous le nom de « silver dollar », pour leur corps rond, très aplati et argenté comme une pièce de monnaie. Comme les pacus, ce sont des Serrasalmidae, cousins herbivores des piranhas.\n\nIl atteint environ 13 cm sans la queue. FishBase signale qu'il filtre le phytoplancton grâce à de longues branchiospines, en plus de brouter les végétaux.",
+        "habitat": "Il est originaire du bassin amazonien, au Brésil et au Pérou.\n\nLes *Metynnis* vivent en bancs dans les rivières, les lacs et les zones inondées riches en végétation, dans une eau chaude, douce et légèrement acide.",
+        "comportement": "Paisible et grégaire, il doit vivre en groupe d'au moins 5 individus, dans un grand bac avec de l'espace de nage. Nerveux lorsqu'il est isolé, il se calme en groupe et avec des cachettes.\n\nHerbivore, il dévore la plupart des plantes d'aquarium : on préfère des plantes robustes ou artificielles, et une alimentation riche en végétaux (légumes, flocons à la spiruline). Il cohabite bien avec des poissons de taille moyenne, paisibles.",
+        "repartition": "Bassin de l'Amazone (Brésil, Pérou)"
+      },
+      "en": {
+        "presentation": "Described in 1878 by Edward Drinker Cope, *Metynnis luna* is one of the fish sold as “silver dollars”, for their round, very flattened body, silvery like a coin. Like the pacus, they are Serrasalmidae, herbivorous cousins of the piranhas.\n\nIt reaches about 13 cm without the tail. FishBase notes that it filters phytoplankton with long gill rakers, as well as grazing plants.",
+        "habitat": "It is native to the Amazon basin, in Brazil and Peru.\n\n*Metynnis* live in shoals in rivers, lakes and flooded areas rich in vegetation, in warm, soft, slightly acidic water.",
+        "comportement": "Peaceful and gregarious, it must live in a group of at least 5, in a large tank with swimming space. Nervous when kept alone, it calms down in a group and with hiding places.\n\nA herbivore, it devours most aquarium plants: choose robust or artificial plants and a diet rich in plant matter (vegetables, spirulina flakes). It lives well with medium-sized, peaceful fish.",
+        "repartition": "Amazon basin (Brazil, Peru)"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "121.jpg"
+      },
+      {
+        "fichier": "121.1.jpg"
+      },
+      {
+        "fichier": "121.2.jpg"
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "slug": "pterygoplichthys-gibbiceps",
+    "nom_scientifique": "Pterygoplichthys gibbiceps",
+    "nom_commun": {
+      "fr": "Pléco léopard",
+      "en": "Leopard sailfin pleco"
+    },
+    "genre": "Pterygoplichthys",
+    "famille": "Loricariidae",
+    "classification": "Siluriformes › Loricariidae",
+    "auteur": "(Kner, 1854)",
+    "uicn": "LC",
+    "zone_geo": "Amérique du Sud",
+    "type_eau": "douce",
+    "regime": "omnivore",
+    "mode_vie": "couple",
+    "comportement": "peu agressif",
+    "robustesse": "robuste",
+    "courant": "fort",
+    "disponibilite": "courant",
+    "taille_cm": 40.0,
+    "longevite_ans": 15,
+    "litrage_mini": 500,
+    "nb_individus_mini": 2,
+    "temperature": [
+      23,
+      27
+    ],
+    "ph": [
+      6.5,
+      7.8
+    ],
+    "gh": [
+      5.0,
+      15.0
+    ],
+    "kh": null,
+    "profil": {
+      "fr": {
+        "presentation": "Décrit en 1854 par Rudolf Kner, le pléco léopard (ou « pléco voile ») se reconnaît à sa haute nageoire dorsale en forme de voile et à son motif réticulé brun et crème. Son nom *gibbiceps* signifie « à tête bossue », pour la crête qui surmonte sa tête.\n\nIl atteint 50 cm et peut vivre plus de 15 ans. Comme les autres *Pterygoplichthys*, il peut respirer de l'air en l'avalant en surface, ce qui l'aide à survivre dans des eaux pauvres en oxygène.",
+        "habitat": "Il est répandu dans le moyen et le haut bassin amazonien et dans l'Orénoque, au Brésil, au Pérou, en Équateur et au Venezuela.\n\nIl vit dans les rivières lentes, les lacs de plaine inondable et les zones inondées, où il broute le biofilm sur le bois et les pierres. Plusieurs *Pterygoplichthys* creusent des terriers dans les berges vaseuses pour s'y abriter et y pondre.",
+        "comportement": "Nocturne et paisible avec les autres espèces, il devient territorial envers les autres grands plécos à l'âge adulte. Sa taille impose un aquarium très spacieux et une filtration puissante, car il produit beaucoup de déchets.\n\nIl se nourrit surtout d'algues et de végétaux, qu'il complète en aquarium par des pastilles, des légumes et du bois tendre à racler. Sa reproduction en aquarium d'amateur est exceptionnelle ; les jeunes du commerce viennent d'élevages en étangs.",
+        "repartition": "Moyen et haut Amazone et bassin de l'Orénoque (Brésil, Pérou, Équateur, Venezuela)"
+      },
+      "en": {
+        "presentation": "Described in 1854 by Rudolf Kner, the leopard (or “sailfin”) pleco is recognised by its tall, sail-shaped dorsal fin and its brown and cream reticulated pattern. Its name *gibbiceps* means “humped head”, for the crest on top of its head.\n\nIt reaches 50 cm and can live for more than 15 years. Like other *Pterygoplichthys*, it can breathe air by gulping it at the surface, which helps it survive in oxygen-poor water.",
+        "habitat": "It is widespread in the middle and upper Amazon basin and the Orinoco, in Brazil, Peru, Ecuador and Venezuela.\n\nIt lives in slow rivers, floodplain lakes and flooded areas, where it grazes the biofilm on wood and stones. Several *Pterygoplichthys* dig burrows in muddy banks to shelter and spawn in.",
+        "comportement": "Nocturnal and peaceful with other species, it becomes territorial towards other large plecos as an adult. Its size calls for a very spacious aquarium and powerful filtration, as it produces a lot of waste.\n\nIt feeds mainly on algae and plant matter, supplemented in the aquarium with tablets, vegetables and soft wood to rasp. Breeding in hobby aquariums is exceptional; young fish in the trade come from pond farms.",
+        "repartition": "Middle and upper Amazon and Orinoco basin (Brazil, Peru, Ecuador, Venezuela)"
+      }
+    },
+    "photos": [
+      {
+        "fichier": "pterygoplichthys-gibbiceps-1.jpg",
+        "auteur": "Britta Beck",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Liberec_Botanischer_Garten_lub_2024-08_img26_Aquarium.jpg"
+      },
+      {
+        "fichier": "pterygoplichthys-gibbiceps-2.jpg",
+        "auteur": "AnatolyPm",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pterygoplichthys_gibbiceps_in_tank.jpg"
+      },
+      {
+        "fichier": "pterygoplichthys-gibbiceps-3.jpg",
+        "auteur": "Karelj",
+        "licence": "Public domain",
+        "licence_url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Pterygoplichthys_gibbiceps_1.jpg"
+      }
+    ]
+  }
+]

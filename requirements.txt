@@ -1,0 +1,13 @@
+torch
+torchvision
+transformers==5.26.0
+peft==0.22.0
+scikit-learn
+numpy
+pillow
+sentencepiece
+protobuf
+fastapi
+uvicorn[standard]
+python-multipart
+gradio==6.33.0

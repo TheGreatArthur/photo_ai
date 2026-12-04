@@ -1,0 +1,52 @@
+{
+ "carinotetraodon-travancoricus": [
+  3,
+  4,
+  6,
+  8,
+  9
+ ],
+ "oryzias-latipes": [
+  2,
+  3,
+  4,
+  6,
+  9,
+  10
+ ],
+ "pseudomugil-signifer": [
+  1,
+  3,
+  5,
+  7,
+  9
+ ],
+ "poecilia-velifera": [
+  3,
+  5,
+  6,
+  9,
+  10
+ ],
+ "poecilia-reticulata": [
+  3,
+  4,
+  5,
+  6
+ ],
+ "corydoras-panda": [
+  8,
+  9
+ ],
+ "epalzeorhynchos-bicolor": [
+  3,
+  4
+ ],
+ "platydoras-armatulus": [
+  2
+ ],
+ "pseudepiplatys-annulatus": [
+  1,
+  2
+ ]
+}

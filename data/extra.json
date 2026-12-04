@@ -1,0 +1,868 @@
+{
+  "paracheirodon-axelrodi": [
+    {
+      "fichier": "paracheirodon-axelrodi-inat-1.jpg",
+      "auteur": "(c) Bailey Duncan, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/396031657",
+      "captif": true
+    },
+    {
+      "fichier": "paracheirodon-axelrodi-inat-2.jpg",
+      "auteur": "(c) Julien Lepage, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/156722438",
+      "captif": true
+    },
+    {
+      "fichier": "paracheirodon-axelrodi-inat-3.jpg",
+      "auteur": "no rights reserved",
+      "licence": "CC0",
+      "source": "https://www.inaturalist.org/observations/290952845",
+      "captif": true
+    },
+    {
+      "fichier": "paracheirodon-axelrodi-inat-4.jpg",
+      "auteur": "no rights reserved",
+      "licence": "CC0",
+      "source": "https://www.inaturalist.org/observations/181444714",
+      "captif": true
+    },
+    {
+      "fichier": "paracheirodon-axelrodi-inat-5.jpg",
+      "auteur": "(c) Alex Sosnovshchenko, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/150070573",
+      "captif": true
+    },
+    {
+      "fichier": "paracheirodon-axelrodi-inat-6.jpg",
+      "auteur": "(c) Nico Hernandez, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/150233306",
+      "captif": true
+    },
+    {
+      "fichier": "paracheirodon-axelrodi-inat-7.jpg",
+      "auteur": "(c) Kaden Slone, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/176670082",
+      "captif": true
+    },
+    {
+      "fichier": "paracheirodon-axelrodi-inat-8.jpg",
+      "auteur": "(c) Diogo Luiz, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/35935814",
+      "captif": true
+    },
+    {
+      "fichier": "paracheirodon-axelrodi-inat-9.jpg",
+      "auteur": "(c) olmagon, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/281624716",
+      "captif": true
+    },
+    {
+      "fichier": "paracheirodon-axelrodi-inat-10.jpg",
+      "auteur": "(c) Guilherme Cameis Freda, some rights reserved (CC BY-SA)",
+      "licence": "CC-BY-SA",
+      "source": "https://www.inaturalist.org/observations/315126536",
+      "captif": true
+    }
+  ],
+  "tyttocharax-tambopatensis": [],
+  "dario-dario": [
+    {
+      "fichier": "dario-dario-inat-1.jpg",
+      "auteur": "(c) Sabarni Sarker, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/140341022",
+      "captif": false
+    },
+    {
+      "fichier": "dario-dario-inat-2.jpg",
+      "auteur": "(c) Sabarni Sarker, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/129388080",
+      "captif": false
+    },
+    {
+      "fichier": "dario-dario-inat-3.jpg",
+      "auteur": "no rights reserved",
+      "licence": "CC0",
+      "source": "https://www.inaturalist.org/observations/65807188",
+      "captif": false
+    }
+  ],
+  "phenacogrammus-interruptus": [
+    {
+      "fichier": "phenacogrammus-interruptus-inat-1.jpg",
+      "auteur": "(c) olmagon, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/281624709",
+      "captif": true
+    },
+    {
+      "fichier": "phenacogrammus-interruptus-inat-2.jpg",
+      "auteur": "(c) Matthew Inabinett, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/343420454",
+      "captif": true
+    },
+    {
+      "fichier": "phenacogrammus-interruptus-inat-3.jpg",
+      "auteur": "(c) Stefano Menchetti, some rights reserved (CC BY-SA)",
+      "licence": "CC-BY-SA",
+      "source": "http://www.inaturalist.org/observations/2798327",
+      "captif": true
+    },
+    {
+      "fichier": "phenacogrammus-interruptus-inat-4.jpg",
+      "auteur": "(c) Igor Balashov, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/183286918",
+      "captif": true
+    },
+    {
+      "fichier": "phenacogrammus-interruptus-inat-5.jpg",
+      "auteur": "(c) Jenny Saito, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/147175892",
+      "captif": true
+    },
+    {
+      "fichier": "phenacogrammus-interruptus-inat-6.jpg",
+      "auteur": "(c) Татьяна Максимова, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/196677469",
+      "captif": true
+    }
+  ],
+  "platydoras-armatulus": [
+    {
+      "fichier": "platydoras-armatulus-inat-1.jpg",
+      "auteur": "(c) Yaron Budowski, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/36487746",
+      "captif": true
+    }
+  ],
+  "epalzeorhynchos-bicolor": [
+    {
+      "fichier": "epalzeorhynchos-bicolor-inat-1.jpg",
+      "auteur": "no rights reserved",
+      "licence": "CC0",
+      "source": "https://www.inaturalist.org/observations/132999002",
+      "captif": true
+    },
+    {
+      "fichier": "epalzeorhynchos-bicolor-inat-2.jpg",
+      "auteur": "(c) Oz Perkins, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/331437419",
+      "captif": true
+    }
+  ],
+  "pangio-kuhlii": [
+    {
+      "fichier": "pangio-kuhlii-inat-1.jpg",
+      "auteur": "no rights reserved",
+      "licence": "CC0",
+      "source": "https://www.inaturalist.org/observations/381834967",
+      "captif": true
+    },
+    {
+      "fichier": "pangio-kuhlii-inat-2.jpg",
+      "auteur": "no rights reserved",
+      "licence": "CC0",
+      "source": "https://www.inaturalist.org/observations/360145657",
+      "captif": true
+    },
+    {
+      "fichier": "pangio-kuhlii-inat-3.jpg",
+      "auteur": "no rights reserved",
+      "licence": "CC0",
+      "source": "https://www.inaturalist.org/observations/268118707",
+      "captif": true
+    }
+  ],
+  "bedotia-madagascariensis": [],
+  "apteronotus-albifrons": [
+    {
+      "fichier": "apteronotus-albifrons-inat-1.jpg",
+      "auteur": "(c) Viktor Strenada, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/417313696",
+      "captif": true
+    },
+    {
+      "fichier": "apteronotus-albifrons-inat-2.jpg",
+      "auteur": "(c) Matthew Inabinett, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/218180139",
+      "captif": true
+    }
+  ],
+  "pimelodus-pictus": [
+    {
+      "fichier": "pimelodus-pictus-inat-1.jpg",
+      "auteur": "(c) Kaden Slone, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/176602312",
+      "captif": true
+    },
+    {
+      "fichier": "pimelodus-pictus-inat-2.jpg",
+      "auteur": "(c) Matthew Inabinett, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/187744189",
+      "captif": true
+    }
+  ],
+  "pterophyllum-scalare": [
+    {
+      "fichier": "pterophyllum-scalare-inat-1.jpg",
+      "auteur": "no rights reserved",
+      "licence": "CC0",
+      "source": "https://www.inaturalist.org/observations/286059673",
+      "captif": true
+    },
+    {
+      "fichier": "pterophyllum-scalare-inat-2.jpg",
+      "auteur": "(c) Matthew Inabinett, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/253837320",
+      "captif": true
+    },
+    {
+      "fichier": "pterophyllum-scalare-inat-3.jpg",
+      "auteur": "(c) Julien Lepage, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/241309078",
+      "captif": true
+    },
+    {
+      "fichier": "pterophyllum-scalare-inat-4.jpg",
+      "auteur": "(c) Nick T., some rights reserved (CC BY-SA)",
+      "licence": "CC-BY-SA",
+      "source": "https://www.inaturalist.org/observations/271102605",
+      "captif": true
+    },
+    {
+      "fichier": "pterophyllum-scalare-inat-5.jpg",
+      "auteur": "(c) Ong Jyh Seng, some rights reserved (CC BY-SA)",
+      "licence": "CC-BY-SA",
+      "source": "https://www.inaturalist.org/observations/58694811",
+      "captif": true
+    },
+    {
+      "fichier": "pterophyllum-scalare-inat-6.jpg",
+      "auteur": "(c) Gannu03, some rights reserved (CC BY-SA)",
+      "licence": "CC-BY-SA",
+      "source": "https://www.inaturalist.org/observations/135671814",
+      "captif": true
+    },
+    {
+      "fichier": "pterophyllum-scalare-inat-7.jpg",
+      "auteur": "(c) Matthew Inabinett, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/285969917",
+      "captif": true
+    },
+    {
+      "fichier": "pterophyllum-scalare-inat-8.jpg",
+      "auteur": "(c) Kaden Slone, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/263826407",
+      "captif": true
+    },
+    {
+      "fichier": "pterophyllum-scalare-inat-9.jpg",
+      "auteur": "(c) Julien Lepage, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/204929723",
+      "captif": true
+    },
+    {
+      "fichier": "pterophyllum-scalare-inat-10.jpg",
+      "auteur": "(c) Matthew Inabinett, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/253827770",
+      "captif": true
+    }
+  ],
+  "glossolepis-incisus": [
+    {
+      "fichier": "glossolepis-incisus-inat-1.jpg",
+      "auteur": "(c) Sarah McRae, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/63362639",
+      "captif": true
+    },
+    {
+      "fichier": "glossolepis-incisus-inat-2.jpg",
+      "auteur": "no rights reserved",
+      "licence": "CC0",
+      "source": "https://www.inaturalist.org/observations/268152502",
+      "captif": true
+    }
+  ],
+  "parambassis-ranga": [
+    {
+      "fichier": "parambassis-ranga-inat-1.jpg",
+      "auteur": "(c) HM Emon, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/318425624",
+      "captif": false
+    },
+    {
+      "fichier": "parambassis-ranga-inat-2.jpg",
+      "auteur": "(c) Zara, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/157971445",
+      "captif": false
+    },
+    {
+      "fichier": "parambassis-ranga-inat-3.jpg",
+      "auteur": "no rights reserved",
+      "licence": "CC0",
+      "source": "https://www.inaturalist.org/observations/349233314",
+      "captif": false
+    }
+  ],
+  "telmatherina-ladigesi": [],
+  "poecilia-velifera": [
+    {
+      "fichier": "poecilia-velifera-inat-1.jpg",
+      "auteur": "(c) Matteo Cassella, some rights reserved (CC BY-SA)",
+      "licence": "CC-BY-SA",
+      "source": "https://www.inaturalist.org/observations/37865394",
+      "captif": false
+    },
+    {
+      "fichier": "poecilia-velifera-inat-2.jpg",
+      "auteur": "(c) Christine Loew, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/29944725",
+      "captif": false
+    },
+    {
+      "fichier": "poecilia-velifera-inat-4.jpg",
+      "auteur": "(c) Nick T., some rights reserved (CC BY-SA)",
+      "licence": "CC-BY-SA",
+      "source": "https://www.inaturalist.org/observations/334173139",
+      "captif": false
+    },
+    {
+      "fichier": "poecilia-velifera-inat-7.jpg",
+      "auteur": "no rights reserved",
+      "licence": "CC0",
+      "source": "https://www.inaturalist.org/observations/235183347",
+      "captif": false
+    },
+    {
+      "fichier": "poecilia-velifera-inat-8.jpg",
+      "auteur": "(c) Matteo Cassella, some rights reserved (CC BY-SA)",
+      "licence": "CC-BY-SA",
+      "source": "https://www.inaturalist.org/observations/40736017",
+      "captif": false
+    }
+  ],
+  "pseudomugil-signifer": [
+    {
+      "fichier": "pseudomugil-signifer-inat-2.jpg",
+      "auteur": "(c) Greg Wallis, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/5110061",
+      "captif": false
+    },
+    {
+      "fichier": "pseudomugil-signifer-inat-4.jpg",
+      "auteur": "(c) prossington, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/259083255",
+      "captif": false
+    },
+    {
+      "fichier": "pseudomugil-signifer-inat-6.jpg",
+      "auteur": "(c) Bryce Watts-Parker, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/315373050",
+      "captif": false
+    },
+    {
+      "fichier": "pseudomugil-signifer-inat-8.jpg",
+      "auteur": "(c) Jane C Frost, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/225921777",
+      "captif": false
+    },
+    {
+      "fichier": "pseudomugil-signifer-inat-10.jpg",
+      "auteur": "(c) Jesse de Vries, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/190051319",
+      "captif": false
+    }
+  ],
+  "carinotetraodon-travancoricus": [
+    {
+      "fichier": "carinotetraodon-travancoricus-inat-1.jpg",
+      "auteur": "(c) PrimateChallenge, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/414595459",
+      "captif": true
+    },
+    {
+      "fichier": "carinotetraodon-travancoricus-inat-2.jpg",
+      "auteur": "(c) Matthew Inabinett, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/218180326",
+      "captif": true
+    },
+    {
+      "fichier": "carinotetraodon-travancoricus-inat-5.jpg",
+      "auteur": "(c) Manoj Karingamadathil, some rights reserved (CC BY-SA)",
+      "licence": "CC-BY-SA",
+      "source": "https://www.inaturalist.org/observations/18015070",
+      "captif": false
+    },
+    {
+      "fichier": "carinotetraodon-travancoricus-inat-7.jpg",
+      "auteur": "(c) Manoj Karingamadathil, some rights reserved (CC BY-SA)",
+      "licence": "CC-BY-SA",
+      "source": "https://www.inaturalist.org/observations/35016217",
+      "captif": false
+    },
+    {
+      "fichier": "carinotetraodon-travancoricus-inat-10.jpg",
+      "auteur": "(c) Manoj Karingamadathil, some rights reserved (CC BY-SA)",
+      "licence": "CC-BY-SA",
+      "source": "https://www.inaturalist.org/observations/29426246",
+      "captif": false
+    }
+  ],
+  "poecilia-reticulata": [
+    {
+      "fichier": "poecilia-reticulata-inat-1.jpg",
+      "auteur": "(c) Иван Пристрем, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/370537460",
+      "captif": true
+    },
+    {
+      "fichier": "poecilia-reticulata-inat-2.jpg",
+      "auteur": "(c) Daniel Schelesky, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/251718251",
+      "captif": true
+    },
+    {
+      "fichier": "poecilia-reticulata-inat-7.jpg",
+      "auteur": "(c) Ondřej Křivan, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/253423875",
+      "captif": true
+    },
+    {
+      "fichier": "poecilia-reticulata-inat-8.jpg",
+      "auteur": "(c) Gold eagle Kroll, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/183918854",
+      "captif": true
+    },
+    {
+      "fichier": "poecilia-reticulata-inat-9.jpg",
+      "auteur": "(c) Kaden Slone, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/406614767",
+      "captif": true
+    },
+    {
+      "fichier": "poecilia-reticulata-inat-10.jpg",
+      "auteur": "(c) Ung Rossen, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/418314981",
+      "captif": true
+    }
+  ],
+  "carnegiella-strigata": [
+    {
+      "fichier": "carnegiella-strigata-inat-1.jpg",
+      "auteur": "(c) Sylvain Eichhorn, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/255189271",
+      "captif": false
+    },
+    {
+      "fichier": "carnegiella-strigata-inat-2.jpg",
+      "auteur": "no rights reserved",
+      "licence": "CC0",
+      "source": "https://www.inaturalist.org/observations/121243602",
+      "captif": false
+    }
+  ],
+  "oryzias-latipes": [
+    {
+      "fichier": "oryzias-latipes-inat-1.jpg",
+      "auteur": "no rights reserved",
+      "licence": "CC0",
+      "source": "https://www.inaturalist.org/observations/205822569",
+      "captif": true
+    },
+    {
+      "fichier": "oryzias-latipes-inat-5.jpg",
+      "auteur": "(c) Zinogre, some rights reserved (CC BY-SA)",
+      "licence": "CC-BY-SA",
+      "source": "https://www.inaturalist.org/observations/109740045",
+      "captif": false
+    },
+    {
+      "fichier": "oryzias-latipes-inat-7.jpg",
+      "auteur": "(c) Liem Malarney, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/396337843",
+      "captif": false
+    },
+    {
+      "fichier": "oryzias-latipes-inat-8.jpg",
+      "auteur": "no rights reserved",
+      "licence": "CC0",
+      "source": "https://www.inaturalist.org/observations/155476725",
+      "captif": false
+    }
+  ],
+  "betta-splendens": [
+    {
+      "fichier": "betta-splendens-inat-1.jpg",
+      "auteur": "no rights reserved",
+      "licence": "CC0",
+      "source": "https://www.inaturalist.org/observations/286055158",
+      "captif": true
+    },
+    {
+      "fichier": "betta-splendens-inat-2.jpg",
+      "auteur": "no rights reserved",
+      "licence": "CC0",
+      "source": "https://www.inaturalist.org/observations/269256547",
+      "captif": true
+    },
+    {
+      "fichier": "betta-splendens-inat-3.jpg",
+      "auteur": "(c) olmagon, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/280882935",
+      "captif": true
+    },
+    {
+      "fichier": "betta-splendens-inat-4.jpg",
+      "auteur": "(c) lunarjade, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/146188281",
+      "captif": true
+    },
+    {
+      "fichier": "betta-splendens-inat-5.jpg",
+      "auteur": "(c) olmagon, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/281624727",
+      "captif": true
+    },
+    {
+      "fichier": "betta-splendens-inat-6.jpg",
+      "auteur": "no rights reserved",
+      "licence": "CC0",
+      "source": "https://www.inaturalist.org/observations/290810063",
+      "captif": true
+    },
+    {
+      "fichier": "betta-splendens-inat-7.jpg",
+      "auteur": "(c) olmagon, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/302932569",
+      "captif": true
+    },
+    {
+      "fichier": "betta-splendens-inat-8.jpg",
+      "auteur": "(c) Rony Ristow, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/336565560",
+      "captif": true
+    },
+    {
+      "fichier": "betta-splendens-inat-9.jpg",
+      "auteur": "(c) Alexis Godin, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/28049101",
+      "captif": true
+    },
+    {
+      "fichier": "betta-splendens-inat-10.jpg",
+      "auteur": "(c) William Harmon, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/38693457",
+      "captif": true
+    }
+  ],
+  "pseudepiplatys-annulatus": [],
+  "corydoras-panda": [
+    {
+      "fichier": "corydoras-panda-inat-1.jpg",
+      "auteur": "no rights reserved",
+      "licence": "CC0",
+      "source": "https://www.inaturalist.org/observations/269256469",
+      "captif": true
+    },
+    {
+      "fichier": "corydoras-panda-inat-2.jpg",
+      "auteur": "(c) olmagon, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/280882975",
+      "captif": true
+    },
+    {
+      "fichier": "corydoras-panda-inat-3.jpg",
+      "auteur": "(c) Jeli, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/248853920",
+      "captif": true
+    },
+    {
+      "fichier": "corydoras-panda-inat-4.jpg",
+      "auteur": "(c) Julien Lepage, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/153557048",
+      "captif": true
+    },
+    {
+      "fichier": "corydoras-panda-inat-5.jpg",
+      "auteur": "(c) Igor Balashov, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/183287004",
+      "captif": true
+    },
+    {
+      "fichier": "corydoras-panda-inat-6.jpg",
+      "auteur": "(c) Artem Abdukakharov, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/411605559",
+      "captif": true
+    },
+    {
+      "fichier": "corydoras-panda-inat-7.jpg",
+      "auteur": "(c) İlhan Arda Ç., some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/417209029",
+      "captif": true
+    },
+    {
+      "fichier": "corydoras-panda-inat-10.jpg",
+      "auteur": "(c) Matthew Inabinett, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/240558957",
+      "captif": true
+    }
+  ],
+  "sewellia-lineolata": [
+    {
+      "fichier": "sewellia-lineolata-inat-1.jpg",
+      "auteur": "(c) Kaden Slone, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/196685849",
+      "captif": true
+    },
+    {
+      "fichier": "sewellia-lineolata-inat-2.jpg",
+      "auteur": "(c) Kaden Slone, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/179504944",
+      "captif": true
+    },
+    {
+      "fichier": "sewellia-lineolata-inat-3.jpg",
+      "auteur": "(c) Kaden Slone, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/180201447",
+      "captif": true
+    }
+  ],
+  "labidochromis-caeruleus": [
+    {
+      "fichier": "labidochromis-caeruleus-inat-1.jpg",
+      "auteur": "no rights reserved",
+      "licence": "CC0",
+      "source": "https://www.inaturalist.org/observations/286057572",
+      "captif": true
+    },
+    {
+      "fichier": "labidochromis-caeruleus-inat-2.jpg",
+      "auteur": "(c) Prakarsha Pilla, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/159127981",
+      "captif": true
+    },
+    {
+      "fichier": "labidochromis-caeruleus-inat-3.jpg",
+      "auteur": "no rights reserved",
+      "licence": "CC0",
+      "source": "https://www.inaturalist.org/observations/136852067",
+      "captif": true
+    },
+    {
+      "fichier": "labidochromis-caeruleus-inat-4.jpg",
+      "auteur": "(c) Polona Gorkič, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/351062403",
+      "captif": true
+    },
+    {
+      "fichier": "labidochromis-caeruleus-inat-5.jpg",
+      "auteur": "(c) Jenny Saito, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/72510491",
+      "captif": true
+    },
+    {
+      "fichier": "labidochromis-caeruleus-inat-6.jpg",
+      "auteur": "(c) evinse, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/128123278",
+      "captif": true
+    },
+    {
+      "fichier": "labidochromis-caeruleus-inat-7.jpg",
+      "auteur": "no rights reserved",
+      "licence": "CC0",
+      "source": "https://www.inaturalist.org/observations/315186602",
+      "captif": true
+    },
+    {
+      "fichier": "labidochromis-caeruleus-inat-8.jpg",
+      "auteur": "(c) Philip Schaffer, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/260924298",
+      "captif": false
+    }
+  ],
+  "nannacara-anomala": [],
+  "gnathonemus-petersii": [
+    {
+      "fichier": "gnathonemus-petersii-inat-1.jpg",
+      "auteur": "(c) Matthew Inabinett, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/175222617",
+      "captif": true
+    },
+    {
+      "fichier": "gnathonemus-petersii-inat-2.jpg",
+      "auteur": "(c) Matthew Inabinett, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/270547453",
+      "captif": true
+    },
+    {
+      "fichier": "gnathonemus-petersii-inat-3.jpg",
+      "auteur": "(c) Matthew Inabinett, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/236319217",
+      "captif": true
+    },
+    {
+      "fichier": "gnathonemus-petersii-inat-4.jpg",
+      "auteur": "(c) John P Friel, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/33814664",
+      "captif": false
+    },
+    {
+      "fichier": "gnathonemus-petersii-inat-5.jpg",
+      "auteur": "(c) John P Friel, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/33814706",
+      "captif": false
+    }
+  ],
+  "kryptopterus-vitreolus": [
+    {
+      "fichier": "kryptopterus-vitreolus-inat-1.jpg",
+      "auteur": "(c) Lauren Gore, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/18097452",
+      "captif": true
+    },
+    {
+      "fichier": "kryptopterus-vitreolus-inat-2.jpg",
+      "auteur": "(c) Kaden Slone, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/176679035",
+      "captif": true
+    }
+  ],
+  "metynnis-luna": [],
+  "pterygoplichthys-gibbiceps": [
+    {
+      "fichier": "pterygoplichthys-gibbiceps-inat-1.jpg",
+      "auteur": "no rights reserved",
+      "licence": "CC0",
+      "source": "https://www.inaturalist.org/observations/242881092",
+      "captif": true
+    },
+    {
+      "fichier": "pterygoplichthys-gibbiceps-inat-2.jpg",
+      "auteur": "(c) Татьяна Максимова, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/196677470",
+      "captif": true
+    },
+    {
+      "fichier": "pterygoplichthys-gibbiceps-inat-3.jpg",
+      "auteur": "(c) Alex Sosnovshchenko, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/150143859",
+      "captif": true
+    },
+    {
+      "fichier": "pterygoplichthys-gibbiceps-inat-4.jpg",
+      "auteur": "(c) Julien Lepage, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/145653897",
+      "captif": true
+    },
+    {
+      "fichier": "pterygoplichthys-gibbiceps-inat-5.jpg",
+      "auteur": "(c) Matthew Inabinett, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/192399276",
+      "captif": true
+    },
+    {
+      "fichier": "pterygoplichthys-gibbiceps-inat-6.jpg",
+      "auteur": "(c) Ong Jyh Seng, some rights reserved (CC BY-SA)",
+      "licence": "CC-BY-SA",
+      "source": "https://www.inaturalist.org/observations/38211388",
+      "captif": true
+    },
+    {
+      "fichier": "pterygoplichthys-gibbiceps-inat-7.jpg",
+      "auteur": "(c) Gold eagle Kroll, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/180642436",
+      "captif": true
+    },
+    {
+      "fichier": "pterygoplichthys-gibbiceps-inat-8.jpg",
+      "auteur": "(c) Mourad Harzallah, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/148703915",
+      "captif": true
+    },
+    {
+      "fichier": "pterygoplichthys-gibbiceps-inat-9.jpg",
+      "auteur": "(c) Ondřej Křivan, some rights reserved (CC BY)",
+      "licence": "CC-BY",
+      "source": "https://www.inaturalist.org/observations/246229462",
+      "captif": true
+    }
+  ]
+}
