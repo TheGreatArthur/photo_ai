@@ -26,7 +26,7 @@ function render(cards, title, ranked) {
   $('#title').textContent = title;
   results.replaceChildren();
   if (!cards.length) {
-    results.append(el('p', 'Aucun résultat.', 'empty'));
+    results.append(el('p', 'Aucun résultat : la requête ne ressemble à aucune espèce de la galerie. Essayez un nom, une couleur ou une forme de poisson.', 'empty'));
     return;
   }
   const max = Math.max(...cards.map((c) => c.score ?? 0), 1e-9);

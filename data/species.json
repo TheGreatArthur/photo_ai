@@ -129,13 +129,25 @@
     },
     "photos": [
       {
-        "fichier": "4.jpg"
+        "fichier": "4.jpg",
+        "auteur": "Collection Aquarius",
+        "licence": "source non documentée",
+        "licence_url": null,
+        "source": null
       },
       {
-        "fichier": "4.1.jpg"
+        "fichier": "4.1.jpg",
+        "auteur": "Collection Aquarius",
+        "licence": "source non documentée",
+        "licence_url": null,
+        "source": null
       },
       {
-        "fichier": "4.2.jpg"
+        "fichier": "4.2.jpg",
+        "auteur": "Collection Aquarius",
+        "licence": "source non documentée",
+        "licence_url": null,
+        "source": null
       }
     ]
   },
@@ -193,13 +205,25 @@
     },
     "photos": [
       {
-        "fichier": "134.jpg"
+        "fichier": "134.jpg",
+        "auteur": "Collection Aquarius",
+        "licence": "source non documentée",
+        "licence_url": null,
+        "source": null
       },
       {
-        "fichier": "134.1.jpg"
+        "fichier": "134.1.jpg",
+        "auteur": "Collection Aquarius",
+        "licence": "source non documentée",
+        "licence_url": null,
+        "source": null
       },
       {
-        "fichier": "134.2.jpg"
+        "fichier": "134.2.jpg",
+        "auteur": "Collection Aquarius",
+        "licence": "source non documentée",
+        "licence_url": null,
+        "source": null
       }
     ]
   },
@@ -2157,13 +2181,25 @@
     },
     "photos": [
       {
-        "fichier": "121.jpg"
+        "fichier": "121.jpg",
+        "auteur": "Collection Aquarius",
+        "licence": "source non documentée",
+        "licence_url": null,
+        "source": null
       },
       {
-        "fichier": "121.1.jpg"
+        "fichier": "121.1.jpg",
+        "auteur": "Collection Aquarius",
+        "licence": "source non documentée",
+        "licence_url": null,
+        "source": null
       },
       {
-        "fichier": "121.2.jpg"
+        "fichier": "121.2.jpg",
+        "auteur": "Collection Aquarius",
+        "licence": "source non documentée",
+        "licence_url": null,
+        "source": null
       }
     ]
   },

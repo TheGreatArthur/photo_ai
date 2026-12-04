@@ -14,6 +14,7 @@ STOP = {
     'montre', 'moi', 'trouve', 'photo', 'photos', 'image', 'the', 'of', 'an', 'and', 'with', 'very', 'show', 'me',
     'find', 'that', 'is', 'has', 'il', 'elle', 'ou', 'or', 'ses', 'son', 'sa', 'its', 'qu', 'y', 'ont', 'avoir',
 }
+MIN_PROBABILITY = 1e-4
 NEGATIONS = r'\b(?:pas|sans|non|ni|not|no|without|sauf|except|excepte)\b'
 SEPARATORS = r',|;|\bmais\b|\bbut\b|\bet\b|\band\b'
 VISUAL_WORDS = {
@@ -158,6 +159,9 @@ class SearchEngine:
              (s['genre'], 1.0), (s['famille'], 1.0)]
             for s in species
         ]
+        model = getattr(encoder, 'model', None)
+        self.scale = float(model.logit_scale.exp().item()) if model is not None and hasattr(model, 'logit_scale') else None
+        self.bias = float(model.logit_bias.item()) if model is not None and hasattr(model, 'logit_bias') else 0.0
         self.tfidf = TfidfVectorizer(preprocessor=norm, stop_words=list(STOP))
         self.fiches = self.tfidf.fit_transform([fiche_text(s) for s in species])
 
@@ -197,8 +201,10 @@ class SearchEngine:
         best_photo = np.array([int(np.argmax(self.photo_species == i)) for i in range(n)])
 
         visual_text = parsed.visual if mode == 'hybride' else parsed.positive or norm(query)
+        relevant = not visual_text
         if visual_text:
             visual, best_photo = self.visual_scores(visual_text)
+            relevant = self.probability(visual.max()) >= MIN_PROBABILITY
             scaled = (visual - visual.min()) / (visual.max() - visual.min() + 1e-9)
             score += scaled if mode == 'hybride' else visual
             for i in range(n):
@@ -211,7 +217,7 @@ class SearchEngine:
                 if scaled[i] > 0.7:
                     reasons[i].append(f'ressemble à « {neg} » (exclu)')
         if mode == 'visuel':
-            return self._results(score, best_photo, reasons, k, parsed)
+            return self._results(score, best_photo, reasons, k, parsed) if relevant else []
 
         names, matched = self.name_scores(parsed.positive)
         strong = np.clip((names - 0.75) / 0.2, 0, 1)
@@ -231,11 +237,18 @@ class SearchEngine:
                     score[i] += 1.2 * ok / len(parsed.criteria)
                     reasons[i].append(f"{'✓' if ok else '✗'} {'pas ' if negated else ''}{label}")
 
-        fiche = self.fiche_scores(parsed.visual)
-        score += 0.6 * fiche
+        fiche = self.fiche_scores(parsed.positive)
+        score += 3.0 * fiche
         for i in np.nonzero(fiche > 0.1)[0]:
             reasons[i].append(f'fiche ({fiche[i]:.2f})')
+        if not (relevant or strong.any() or parsed.criteria or (fiche > 0.1).any()):
+            return []
         return self._results(score, best_photo, reasons, k, parsed)
+
+    def probability(self, cosine: float) -> float:
+        if self.scale is None:
+            return 1.0
+        return float(1 / (1 + np.exp(-(cosine * self.scale + self.bias))))
 
     def search_image(self, image, k: int = 6) -> list[dict]:
         emb = self.encoder.encode_images([image])[0]
@@ -249,7 +262,8 @@ class SearchEngine:
         return self._results(score, best_photo, reasons, k, None)
 
     def rank(self, query: str, mode: str = 'hybride') -> list[int]:
-        return [r['index'] for r in self.search(query, k=len(self.species), mode=mode)]
+        found = [r['index'] for r in self.search(query, k=len(self.species), mode=mode)]
+        return found + [i for i in range(len(self.species)) if i not in found]
 
     def _results(self, score, best_photo, reasons, k, parsed) -> list[dict]:
         order = np.argsort(-score)[:k]

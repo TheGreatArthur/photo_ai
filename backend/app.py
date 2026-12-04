@@ -7,7 +7,7 @@ from fastapi import FastAPI, File, HTTPException, Query, UploadFile
 from fastapi.staticfiles import StaticFiles
 from PIL import Image
 
-from fishsearch import MODEL_ID, Encoder, SearchEngine, gallery, load_species, load_vlm
+from fishsearch import MODEL_ID, Encoder, SearchEngine, gallery, load_species, load_vlm, parse
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / 'data'
@@ -70,7 +70,7 @@ def search(q: str = Query(..., min_length=1), k: int = 6, mode: str = 'hybride')
         raise HTTPException(400, 'mode: hybride ou visuel')
     with lock:
         results = engine.search(q, k=k, mode=mode)
-    return {'requete': q, 'comprise': results[0]['parsed'] if results else None, 'resultats': [card(r['index'], r) for r in results]}
+    return {'requete': q, 'comprise': parse(q).summary(), 'resultats': [card(r['index'], r) for r in results]}
 
 
 @app.post('/api/search-image')

@@ -11,3 +11,6 @@ fastapi
 uvicorn[standard]
 python-multipart
 gradio==6.33.0
+matplotlib
+pandas
+tqdm

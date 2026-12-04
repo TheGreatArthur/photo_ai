@@ -39,7 +39,7 @@ def split(species: list[dict], data_dir: Path, seed: int = 0, use_extra: bool = 
         test.append(photos[held])
         train += [p for j, p in enumerate(photos) if j != held]
         train += [
-            Photo(i, e['fichier'], Path(data_dir) / 'extra' / e['fichier'], 'inaturalist')
+            Photo(i, e['fichier'], Path(data_dir) / 'extra' / e['fichier'], 'extra')
             for e in extra.get(s['slug'], [])
             if (Path(data_dir) / 'extra' / e['fichier']).exists()
         ]

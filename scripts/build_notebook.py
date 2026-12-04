@@ -10,28 +10,46 @@ Projet NLP & Computer Vision : retrouver des photos de poissons en tapant une ph
 
 **Approche** : modèle texte-image pré-entraîné **SigLIP 2** (Google, multilingue) affiné par **LoRA** sur 30 espèces, avec des textes générés automatiquement (fiches Aquarius + descriptions détaillées produites par le modèle open source **Qwen2.5-VL**). La recherche finale est **hybride** : similarité visuelle + correspondance des noms + critères extraits de la requête.
 
-Exécution : Colab, GPU T4 gratuit (*Exécution → Modifier le type d'exécution → T4 GPU*). Déposer `photo_ai_colab.zip` à la racine de Google Drive.'''),
+Exécution : Colab, GPU T4 gratuit (*Exécution → Modifier le type d'exécution → T4 GPU*). Le code et les images sont récupérés en clonant le dépôt GitHub. Dépôt privé : ajouter un secret Colab `GITHUB_TOKEN` (icône 🔑), ou envoyer `photo_ai_colab.zip` quand la première cellule le demande. Sans GPU disponible, le notebook tourne aussi sur CPU (sans les descriptions Qwen).'''),
 
 ('md', '## 0. Installation'),
 ('code', '''!pip -q install "transformers==5.26.0" "peft==0.22.0" "gradio==6.33.0" accelerate scikit-learn'''),
-('code', '''import os, sys, json, zipfile, random
+('code', '''import os, sys, json, zipfile, random, subprocess
 from pathlib import Path
+
+REPO = 'https://github.com/TheGreatArthur/photo_ai.git'
+USE_DRIVE = False
 
 IN_COLAB = 'google.colab' in sys.modules
 if IN_COLAB:
-    from google.colab import drive
-    drive.mount('/content/drive')
-    DRIVE = Path('/content/drive/MyDrive')
     ROOT = Path('/content/photo_ai')
-    if not ROOT.exists():
-        zipfile.ZipFile(DRIVE / 'photo_ai_colab.zip').extractall(ROOT)
-    OUT = DRIVE / 'photo_ai_outputs'
+    if not (ROOT / 'fishsearch').exists():
+        token = None
+        try:
+            from google.colab import userdata
+            token = userdata.get('GITHUB_TOKEN')
+        except Exception:
+            pass
+        url = REPO.replace('https://', f'https://{token}@') if token else REPO
+        cloned = subprocess.run(['git', 'clone', '-q', '--depth', '1', url, str(ROOT)], env={**os.environ, 'GIT_TERMINAL_PROMPT': '0'}).returncode == 0
+        if not cloned:
+            from google.colab import files
+            print('Clone GitHub impossible (dépôt privé sans jeton GITHUB_TOKEN) : sélectionnez photo_ai_colab.zip')
+            uploaded = files.upload()
+            zipfile.ZipFile(next(iter(uploaded))).extractall(ROOT)
+    if USE_DRIVE:
+        from google.colab import drive
+        drive.mount('/content/drive')
+        OUT = Path('/content/drive/MyDrive/photo_ai_outputs')
+    else:
+        OUT = Path('/content/photo_ai_outputs')
 else:
     ROOT = Path.cwd().parent
     OUT = ROOT / 'models'
 OUT.mkdir(parents=True, exist_ok=True)
 DATA = ROOT / 'data'
-sys.path.insert(0, str(ROOT))'''),
+sys.path.insert(0, str(ROOT))
+print('données :', DATA, '| sorties :', OUT)'''),
 ('code', '''SEED = 0
 EPOCHS = 12
 BATCH_SIZE = 32
@@ -51,7 +69,9 @@ from fishsearch import load_species, gallery, split, load_extra, CaptionPool, En
 
 random.seed(SEED); np.random.seed(SEED); torch.manual_seed(SEED)
 DEVICE = pick_device()
-print('device :', DEVICE, '| modèle :', MODEL_ID)'''),
+print('device :', DEVICE, '| modèle :', MODEL_ID)
+if DEVICE == 'cpu':
+    print('Pas de GPU : les descriptions Qwen2.5-VL sont sautées et l\\'entraînement sera plus lent (≈ 15 min).')'''),
 
 ('md', '## 1. Les données\n30 espèces variées tirées au hasard dans la base Aquarius (une par famille, en commençant par le cardinalis), 3 photos chacune, plus des photos iNaturalist sous licence libre.'),
 ('code', '''species = load_species(DATA)
@@ -59,9 +79,9 @@ extra = load_extra(DATA)
 table = pd.DataFrame([{
     'nom commun': s['nom_commun']['fr'], 'english': s['nom_commun']['en'], 'nom scientifique': s['nom_scientifique'],
     'genre': s['genre'], 'famille': s['famille'], 'zone': s['zone_geo'], 'taille (cm)': s['taille_cm'],
-    'régime': s['regime'], 'comportement': s['comportement'], 'photos iNat': len(extra.get(s['slug'], [])),
+    'régime': s['regime'], 'comportement': s['comportement'], 'photos supp.': len(extra.get(s['slug'], [])),
 } for s in species])
-print(len(species), 'espèces |', sum(len(s['photos']) for s in species), 'photos Aquarius |', table['photos iNat'].sum(), 'photos iNaturalist')
+print(len(species), 'espèces |', sum(len(s['photos']) for s in species), 'photos Aquarius |', table['photos supp.'].sum(), 'photos supplémentaires (iNaturalist + Wikimedia)')
 table'''),
 ('code', '''fig, axes = plt.subplots(5, 6, figsize=(18, 12))
 for ax, s in zip(axes.ravel(), species):
@@ -70,17 +90,17 @@ for ax, s in zip(axes.ravel(), species):
     ax.axis('off')
 plt.tight_layout()'''),
 
-('md', '## 2. Découpage entraînement / validation / test\n- **Test** : 1 photo Aquarius par espèce, jamais vue pendant l\'entraînement.\n- **Validation** : 1 photo iNaturalist par espèce (quand il y en a au moins 3) pour choisir la meilleure époque.\n- **Entraînement** : le reste (2 photos Aquarius + photos iNaturalist).'),
+('md', '## 2. Découpage entraînement / validation / test\n- **Test** : 1 photo Aquarius par espèce, jamais vue pendant l\'entraînement.\n- **Validation** : 1 photo supplémentaire (iNaturalist ou Wikimedia) par espèce (quand il y en a au moins 3) pour choisir la meilleure époque.\n- **Entraînement** : le reste (2 photos Aquarius + photos supplémentaires).'),
 ('code', '''train, test = split(species, DATA, seed=SEED)
 val, seen = [], set()
-counts = {i: sum(p.species == i and p.source == 'inaturalist' for p in train) for i in range(len(species))}
+counts = {i: sum(p.species == i and p.source == 'extra' for p in train) for i in range(len(species))}
 for p in train:
-    if p.source == 'inaturalist' and counts[p.species] >= 3 and p.species not in seen:
+    if p.source == 'extra' and counts[p.species] >= 3 and p.species not in seen:
         val.append(p); seen.add(p.species)
 train = [p for p in train if p not in val]
 print(f'entraînement : {len(train)} photos | validation : {len(val)} | test : {len(test)}')'''),
 
-('md', '## 3. Descriptions détaillées des 90 photos (Qwen2.5-VL, open source)\nUn modèle vision-langage décrit chaque photo (couleurs, motifs, forme). Personne n\'écrit de description à la main : ces textes servent à apprendre au modèle à relier une description à une photo. Résultat mis en cache sur Drive (`descriptions_vlm.json`), environ 10 minutes sur T4.'),
+('md', '## 3. Descriptions détaillées des 90 photos (Qwen2.5-VL, open source)\nUn modèle vision-langage décrit chaque photo (couleurs, motifs, forme). Personne n\'écrit de description à la main : ces textes servent à apprendre au modèle à relier une description à une photo. Environ 10 minutes sur T4 ; résultat sauvé dans `descriptions_vlm.json` (relu depuis `data/` s\'il y est déjà).'),
 ('code', '''from fishsearch.captions import VLM_MODEL, VLM_PROMPT
 
 desc_path = OUT / 'descriptions_vlm.json'
@@ -289,7 +309,7 @@ engine = SearchEngine(species, tuned, full_gallery(species, DATA))
 demo = build_demo(engine, DATA)
 demo.launch(share=IN_COLAB, debug=False)'''),
 
-('md', '## 10. Export pour le site local\nTélécharger `photo_ai_model.zip` puis le dézipper dans le dossier `models/` du projet.'),
+('md', '## 10. Export pour le site local\nTélécharger `photo_ai_model.zip` puis le dézipper dans le dossier `models/` du projet. Pour ne pas regénérer les descriptions la prochaine fois, copier `descriptions_vlm.json` dans `data/` et le pousser sur GitHub.'),
 ('code', '''import shutil
 archive = shutil.make_archive(str(ROOT / 'photo_ai_model'), 'zip', root_dir=OUT, base_dir='.')
 print(archive)

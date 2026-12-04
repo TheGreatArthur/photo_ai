@@ -2,6 +2,8 @@ from pathlib import Path
 
 import gradio as gr
 
+from .engine import parse
+
 EXAMPLES = [
     'cardinalis',
     'poisson jaune vif',
@@ -45,6 +47,8 @@ def build_demo(engine, data_dir: Path, k: int = 6) -> gr.Blocks:
         if not query or not query.strip():
             return [], '', {}
         results = engine.search(query, k=k, mode=mode)
+        if not results:
+            return [], '<p><b>Aucun résultat</b> : la requête ne ressemble à aucune espèce de la galerie.</p>', parse(query).summary()
         gallery, html = render(results)
         return gallery, html, results[0]['parsed'] or {}
 

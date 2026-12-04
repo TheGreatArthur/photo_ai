@@ -29,6 +29,7 @@ LOOKUPS = {
     'dispo': 'id_dispo',
     'courant': 'id_courant',
 }
+UNKNOWN_CREDIT = {'auteur': 'Collection Aquarius', 'licence': 'source non documentée', 'licence_url': None, 'source': None}
 PROFILE_FIELDS = ('presentation', 'habitat', 'comportement', 'repartition')
 
 
@@ -102,7 +103,7 @@ def record(s: dict, en: dict, credits: dict) -> dict:
             'fr': fr_profile,
             'en': {k: en_profile.get(k) for k in PROFILE_FIELDS},
         },
-        'photos': [{'fichier': f, **credits.get(f, {})} for f in photos],
+        'photos': [{'fichier': f, **credits.get(f, UNKNOWN_CREDIT)} for f in photos],
     }
 
 
