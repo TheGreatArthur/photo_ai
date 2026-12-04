@@ -56,6 +56,8 @@ BATCH_SIZE = 32
 LR = 2e-4
 LORA_RANK = 16
 MAX_STEPS = None
+PATIENCE = 3
+MAX_MINUTES = 20
 GENERATE_DESCRIPTIONS = True
 DESCRIPTION_BATCH = 8'''),
 ('code', '''import numpy as np
@@ -234,7 +236,8 @@ plt.figure(figsize=(6, 5))
 plt.imshow(torch.sigmoid(logits).float().cpu(), vmin=0, vmax=1, cmap='viridis')
 plt.colorbar(label='P(même espèce)'); plt.xlabel('textes'); plt.ylabel('photos')
 plt.title(f'Avant entraînement : perte = {loss.item():.2f}')'''),
-('code', '''from peft import LoraConfig, get_peft_model
+('code', '''import time
+from peft import LoraConfig, get_peft_model
 
 model = get_peft_model(model, LoraConfig(r=LORA_RANK, lora_alpha=2 * LORA_RANK, lora_dropout=0.1, target_modules=['q_proj', 'v_proj']))
 model.print_trainable_parameters()
@@ -251,8 +254,11 @@ steps = EPOCHS * len(loader) if MAX_STEPS is None else MAX_STEPS
 optimizer = torch.optim.AdamW([p for p in model.parameters() if p.requires_grad], lr=LR, weight_decay=0.01)
 scheduler = torch.optim.lr_scheduler.OneCycleLR(optimizer, max_lr=LR, total_steps=steps, pct_start=0.1)
 scaler = torch.amp.GradScaler(enabled=DEVICE == 'cuda')
-history, val_history, best, step = [], [], (-1, None), 0
+history, val_history, best, step, stale = [], [], (-1, None), 0, 0
+if DEVICE == 'cpu':
+    print('Attention : pas de GPU, chaque époque prend plusieurs minutes (Exécution → Modifier le type d\\'exécution → T4 GPU)')
 print('validation avant :', val_accuracy())
+start = time.time()
 
 model.train()
 for epoch in range(EPOCHS):
@@ -267,9 +273,17 @@ for epoch in range(EPOCHS):
             break
     acc = val_accuracy()
     val_history.append(acc)
+    stale = 0 if acc > best[0] else stale + 1
     if acc >= best[0]:
         best = (acc, {k: v.detach().clone() for k, v in model.state_dict().items() if 'lora' in k})
-    print(f'époque {epoch + 1} : perte {np.mean(history[-len(loader):]):.3f} | validation R@1 {acc:.2f}')
+    minutes = (time.time() - start) / 60
+    print(f'époque {epoch + 1} : perte {np.mean(history[-len(loader):]):.3f} | validation R@1 {acc:.2f} | {minutes:.1f} min')
+    if stale >= PATIENCE:
+        print(f'early stopping : pas de progrès depuis {PATIENCE} époques')
+        break
+    if minutes > MAX_MINUTES:
+        print(f'arrêt : limite de {MAX_MINUTES} minutes atteinte')
+        break
     if step >= steps:
         break
 
